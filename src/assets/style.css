@@ -568,6 +568,15 @@ a.model:hover { box-shadow: 0 0 24px rgba(74, 168, 255, .45); }
 .person-status-info { border-color: rgba(140, 200, 255, .6); color: var(--blue-soft); }
 .person .src { margin-top: auto; }
 
+.defs { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: .7rem; margin: 0 0 1rem; }
+.defs > div { display: flex; flex-direction: column; gap: .3rem; padding: .9rem 1rem; border: 1px solid rgba(90, 170, 255, .35); border-radius: 14px; background: rgba(10, 34, 98, .45); }
+.defs b { font-family: var(--head); font-weight: 500; color: var(--gold); }
+.defs span { font-size: .92rem; line-height: 1.5; color: var(--muted); }
+.entity { display: inline-block; margin: .25rem 0 1rem !important; padding: .7rem 1.1rem; border: 1px solid rgba(255, 201, 74, .55); border-radius: 12px; background: rgba(6, 22, 66, .6); font-family: var(--head); font-size: 1.2rem; color: var(--gold) !important; letter-spacing: .02em; }
+.ev-single { margin: .5rem 0 1rem; }
+.evidence .src-row { grid-template-columns: minmax(0, 1fr); margin: .75rem 0 0; }
+.questions b { color: #fff; font-weight: 500; }
+
 /* ---------- Footer ---------- */
 .site-footer { padding-block: 2rem 3rem; border-top: 1px solid var(--line); text-align: center; }
 .motto { margin: 0 0 1rem; font-family: var(--head); letter-spacing: .28em; color: var(--gold); }

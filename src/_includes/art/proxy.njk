@@ -1,0 +1,31 @@
+{#- ภาพประกอบหัวข้อ 7.4: Proxy Contract ส่งต่อการเรียกใช้ไปยัง Implementation Contract; ผู้มีสิทธิ์ Upgrade ยังต้องตรวจสอบ -#}
+{%- set th = lang == "th" -%}
+{%- set t = {
+  user: th and "ผู้ใช้งาน / Wallet / dApp" or "User / Wallet / dApp",
+  call: th and "เรียกใช้ฟังก์ชัน" or "Function call",
+  fwd: th and "ส่งต่อการเรียกใช้" or "Forwards the call",
+  impl: th and "ชุดคำสั่งการทำงาน" or "Operational code",
+  admin: th and "ผู้มีสิทธิ์เปลี่ยน Implementation ?" or "Who can change the implementation?",
+  up: th and "Upgrade" or "Upgrade"
+} -%}
+<svg class="art art-wide" viewBox="0 0 900 250" role="img" aria-label="{{ t.user }} → Proxy Contract → Implementation Contract; {{ t.admin }}" fill="none">
+  <defs><marker id="pxa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4aa8ff"/></marker></defs>
+  <rect x="20" y="130" width="200" height="80" rx="14" fill="#071d55" stroke="#4aa8ff" stroke-width="2"/>
+  <text x="120" y="176" text-anchor="middle" fill="#fff" font-family="IBM Plex Sans Thai,sans-serif" font-size="14">{{ t.user }}</text>
+  <line x1="224" y1="170" x2="326" y2="170" stroke="#4aa8ff" stroke-width="2" marker-end="url(#pxa)"/>
+  <text x="275" y="158" text-anchor="middle" fill="#9cc4ff" font-family="IBM Plex Sans Thai,sans-serif" font-size="12">{{ t.call }}</text>
+  <rect x="330" y="120" width="240" height="100" rx="14" fill="#0b2a78" stroke="#ffc94a" stroke-width="2"/>
+  <text x="450" y="160" text-anchor="middle" fill="#fff" font-family="Kanit,sans-serif" font-size="17">Proxy Contract</text>
+  <text x="450" y="184" text-anchor="middle" fill="#ffd34d" font-family="ui-monospace,Consolas,monospace" font-size="12">ONE (OES) · 0xB85c…83a7</text>
+  <text x="450" y="204" text-anchor="middle" fill="#9cc4ff" font-family="IBM Plex Sans Thai,sans-serif" font-size="12">Polygon</text>
+  <line x1="574" y1="170" x2="676" y2="170" stroke="#4aa8ff" stroke-width="2" marker-end="url(#pxa)"/>
+  <text x="625" y="158" text-anchor="middle" fill="#9cc4ff" font-family="IBM Plex Sans Thai,sans-serif" font-size="12">{{ t.fwd }}</text>
+  <rect x="680" y="120" width="200" height="100" rx="14" fill="#071d55" stroke="#4aa8ff" stroke-width="2"/>
+  <text x="780" y="160" text-anchor="middle" fill="#fff" font-family="Kanit,sans-serif" font-size="16">Implementation</text>
+  <text x="780" y="180" text-anchor="middle" fill="#fff" font-family="Kanit,sans-serif" font-size="16">Contract</text>
+  <text x="780" y="204" text-anchor="middle" fill="#9cc4ff" font-family="IBM Plex Sans Thai,sans-serif" font-size="12">{{ t.impl }}</text>
+  <rect x="560" y="18" width="320" height="56" rx="12" fill="#030a22" stroke="#ffc94a" stroke-dasharray="6 5"/>
+  <text x="720" y="51" text-anchor="middle" fill="#ffd34d" font-family="IBM Plex Sans Thai,sans-serif" font-size="14">{{ t.admin }}</text>
+  <path d="M780 76 V118" stroke="#ffc94a" stroke-width="2" stroke-dasharray="5 5"/>
+  <text x="790" y="102" fill="#ffc94a" font-family="IBM Plex Sans Thai,sans-serif" font-size="12">{{ t.up }}</text>
+</svg>

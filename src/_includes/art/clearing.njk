@@ -1,0 +1,28 @@
+{#- ภาพประกอบหัวข้อ 13.6: ผู้ซื้อ -> Clearing Wallet (Clearing Period) -> Settlement -> ผู้ขาย; เส้นประ = คืนเงินตามเงื่อนไข -#}
+{%- set th = lang == "th" -%}
+{%- set t = {
+  buyer: th and "ผู้ซื้อ" or "Buyer",
+  pay: th and "ชำระเงิน (Fiat + ONE/OESP)" or "Payment (fiat + ONE/OESP)",
+  period: "Clearing Period",
+  merchant: th and "ผู้ขาย" or "Merchant",
+  refund: th and "คืนเงินตามเงื่อนไข / ข้อพิพาท" or "Refund under conditions / disputes"
+} -%}
+<svg class="art art-wide" viewBox="0 0 900 240" role="img" aria-label="{{ t.buyer }} → Clearing Wallet ({{ t.period }}) → Settlement → {{ t.merchant }}; {{ t.refund }}" fill="none">
+  <defs><marker id="cla" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4aa8ff"/></marker>
+  <marker id="clg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#ffc94a"/></marker></defs>
+  <circle cx="80" cy="90" r="52" fill="#071d55" stroke="#4aa8ff" stroke-width="2"/>
+  <text x="80" y="96" text-anchor="middle" fill="#fff" font-family="IBM Plex Sans Thai,sans-serif" font-size="16">{{ t.buyer }}</text>
+  <line x1="136" y1="90" x2="276" y2="90" stroke="#4aa8ff" stroke-width="2" marker-end="url(#cla)"/>
+  <text x="206" y="76" text-anchor="middle" fill="#9cc4ff" font-family="IBM Plex Sans Thai,sans-serif" font-size="12">{{ t.pay }}</text>
+  <rect x="280" y="40" width="220" height="100" rx="14" fill="#0b2a78" stroke="#ffc94a" stroke-width="2"/>
+  <text x="390" y="84" text-anchor="middle" fill="#fff" font-family="Kanit,sans-serif" font-size="17">Clearing Wallet</text>
+  <text x="390" y="110" text-anchor="middle" fill="#ffd34d" font-family="IBM Plex Sans Thai,sans-serif" font-size="13">{{ t.period }}</text>
+  <line x1="504" y1="90" x2="606" y2="90" stroke="#4aa8ff" stroke-width="2" marker-end="url(#cla)"/>
+  <rect x="610" y="58" width="130" height="64" rx="12" fill="#071d55" stroke="#4aa8ff" stroke-width="2"/>
+  <text x="675" y="96" text-anchor="middle" fill="#fff" font-family="Kanit,sans-serif" font-size="15">Settlement</text>
+  <line x1="744" y1="90" x2="786" y2="90" stroke="#4aa8ff" stroke-width="2" marker-end="url(#cla)"/>
+  <circle cx="840" cy="90" r="50" fill="#071d55" stroke="#4aa8ff" stroke-width="2"/>
+  <text x="840" y="96" text-anchor="middle" fill="#fff" font-family="IBM Plex Sans Thai,sans-serif" font-size="16">{{ t.merchant }}</text>
+  <path d="M390 144 V200 H80 V146" stroke="#ffc94a" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#clg)"/>
+  <text x="235" y="222" text-anchor="middle" fill="#ffd34d" font-family="IBM Plex Sans Thai,sans-serif" font-size="13">{{ t.refund }}</text>
+</svg>

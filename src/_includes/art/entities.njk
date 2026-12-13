@@ -1,0 +1,24 @@
+{#- ภาพประกอบหัวข้อ 3.4: นิติบุคคลสามแห่งที่ปรากฏในเอกสาร เส้นประ + "?" = ความสัมพันธ์ยังไม่ได้รับการยืนยัน -#}
+{%- set th = lang == "th" -%}
+{%- set boxes = [
+  ["OneCoin Ltd.", "", (th and "บัลแกเรีย · 2014" or "Bulgaria · 2014"), (th and "เอกสารของ DOJ" or "DOJ records")],
+  ["ONE ECOSYSTEM WORLD", "JOINT STOCK COMPANY", (th and "เวียดนาม" or "Vietnam"), "General Terms & Conditions"],
+  ["DEALSHAKER GLOBAL", "PTE. LTD.", (th and "สิงคโปร์ · 2024" or "Singapore · 2024"), "UEN 202447041M"]
+] -%}
+{%- set q = th and "ความสัมพันธ์ระหว่างนิติบุคคลยังต้องตรวจสอบจากเอกสารทางกฎหมาย" or "Relationships between these entities require verification through legal documents" -%}
+<svg class="art art-wide" viewBox="0 0 900 230" role="img" aria-label="OneCoin Ltd. ? ONE ECOSYSTEM WORLD JOINT STOCK COMPANY ? DEALSHAKER GLOBAL PTE. LTD. — {{ q }}" fill="none">
+  {%- for b in boxes %}
+  {%- set x = 20 + loop.index0 * 305 %}
+  <rect x="{{ x }}" y="20" width="250" height="140" rx="16" fill="#071d55" stroke="#4aa8ff" stroke-width="2"/>
+  <text x="{{ x + 125 }}" y="{{ 62 if b[1] else 72 }}" text-anchor="middle" fill="#fff" font-family="Kanit,sans-serif" font-size="16">{{ b[0] }}</text>
+  {%- if b[1] %}<text x="{{ x + 125 }}" y="84" text-anchor="middle" fill="#fff" font-family="Kanit,sans-serif" font-size="14">{{ b[1] }}</text>{% endif %}
+  <text x="{{ x + 125 }}" y="114" text-anchor="middle" fill="#ffd34d" font-family="IBM Plex Sans Thai,sans-serif" font-size="14">{{ b[2] }}</text>
+  <text x="{{ x + 125 }}" y="140" text-anchor="middle" fill="#9cc4ff" font-family="IBM Plex Sans Thai,sans-serif" font-size="12">{{ b[3] }}</text>
+  {%- if not loop.last %}
+  <line x1="{{ x + 254 }}" y1="90" x2="{{ x + 301 }}" y2="90" stroke="#ffc94a" stroke-width="2" stroke-dasharray="5 5"/>
+  <circle cx="{{ x + 277 }}" cy="90" r="14" fill="#030a22" stroke="#ffc94a"/>
+  <text x="{{ x + 277 }}" y="96" text-anchor="middle" fill="#ffd34d" font-family="Kanit,sans-serif" font-size="15">?</text>
+  {%- endif %}
+  {%- endfor %}
+  <text x="450" y="205" text-anchor="middle" fill="#ffc94a" font-family="IBM Plex Sans Thai,sans-serif" font-size="15">{{ q }}</text>
+</svg>
