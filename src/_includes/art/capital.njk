@@ -1,0 +1,34 @@
+{#- ภาพประกอบหน้า Foundation หัวข้อ 3: เส้นทางเงินทุนตามหลักการดำเนินงานที่เสนอ (ป้ายตามภาษาของหน้า) -#}
+{%- set th = lang == "th" -%}
+{%- set t = {
+  own: th and "เงินทุนส่วนตัว" or "Personal capital",
+  core: th and "เงินทุนหลักของมูลนิธิ" or "Foundation capital",
+  keep: th and "มุ่งรักษาเงินทุนหลัก" or "Preserved as a priority",
+  goal: th and "วัตถุประสงค์ของมูลนิธิ" or "Foundation objectives",
+  board: th and "คณะกรรมการพิจารณาและอนุมัติ" or "Committee review and approval",
+  inv: th and "การลงทุนในสินทรัพย์อื่น" or "Investments in other assets",
+  pub: th and "ไม่เปิดรับบริจาคจากบุคคลทั่วไป" or "No public fundraising or donations",
+  pub1: th and "ไม่เปิดรับบริจาค" or "No public fundraising",
+  pub2: th and "จากบุคคลทั่วไป" or "or donations"
+} -%}
+<svg class="art art-wide" viewBox="0 0 900 300" role="img" aria-label="{{ t.own }} → {{ t.core }} → {{ t.goal }}; {{ t.inv }}: {{ t.board }}; {{ t.pub }}" fill="none">
+  <defs><marker id="cpa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4aa8ff"/></marker></defs>
+  <rect x="20" y="50" width="200" height="80" rx="14" fill="#071d55" stroke="#4aa8ff" stroke-width="2"/>
+  <text x="120" y="96" text-anchor="middle" fill="#fff" font-family="IBM Plex Sans Thai,sans-serif" font-size="16">{{ t.own }}</text>
+  <line x1="224" y1="90" x2="326" y2="90" stroke="#4aa8ff" stroke-width="2" marker-end="url(#cpa)"/>
+  <rect x="330" y="36" width="240" height="108" rx="16" fill="#0b2a78" stroke="#ffc94a" stroke-width="2"/>
+  <text x="450" y="84" text-anchor="middle" fill="#fff" font-family="IBM Plex Sans Thai,sans-serif" font-size="17">{{ t.core }}</text>
+  <text x="450" y="110" text-anchor="middle" fill="#ffd34d" font-family="IBM Plex Sans Thai,sans-serif" font-size="13">{{ t.keep }}</text>
+  <line x1="574" y1="90" x2="676" y2="90" stroke="#4aa8ff" stroke-width="2" marker-end="url(#cpa)"/>
+  <rect x="680" y="50" width="200" height="80" rx="14" fill="#071d55" stroke="#4aa8ff" stroke-width="2"/>
+  <text x="780" y="96" text-anchor="middle" fill="#fff" font-family="IBM Plex Sans Thai,sans-serif" font-size="16">{{ t.goal }}</text>
+  <path d="M450 148 V196" stroke="#ffc94a" stroke-width="2" stroke-dasharray="5 5"/>
+  <rect x="300" y="200" width="300" height="76" rx="14" fill="#030a22" stroke="#ffc94a" stroke-dasharray="6 5"/>
+  <text x="450" y="232" text-anchor="middle" fill="#ffd34d" font-family="IBM Plex Sans Thai,sans-serif" font-size="14">{{ t.inv }}</text>
+  <text x="450" y="256" text-anchor="middle" fill="#9cc4ff" font-family="IBM Plex Sans Thai,sans-serif" font-size="13">{{ t.board }}</text>
+  <rect x="20" y="200" width="200" height="76" rx="14" fill="#030a22" stroke="#7d8db5" stroke-dasharray="4 4"/>
+  <text x="120" y="234" text-anchor="middle" fill="#9fb0d8" font-family="IBM Plex Sans Thai,sans-serif" font-size="14">{{ t.pub1 }}</text>
+  <text x="120" y="256" text-anchor="middle" fill="#9fb0d8" font-family="IBM Plex Sans Thai,sans-serif" font-size="14">{{ t.pub2 }}</text>
+  <path d="M120 196 V138" stroke="#7d8db5" stroke-width="2"/>
+  <path d="M110 158 l20 20 M130 158 l-20 20" stroke="#ff6b6b" stroke-width="2.5"/>
+</svg>

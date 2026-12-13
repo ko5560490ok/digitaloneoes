@@ -577,6 +577,11 @@ a.model:hover { box-shadow: 0 0 24px rgba(74, 168, 255, .45); }
 .evidence .src-row { grid-template-columns: minmax(0, 1fr); margin: .75rem 0 0; }
 .questions b { color: #fff; font-weight: 500; }
 
+.status-line { display: inline-block; margin: 1.4rem auto 0 !important; padding: .6rem 1.1rem; border: 1px dashed rgba(255, 201, 74, .6); border-radius: 14px; font-size: .92rem; color: var(--muted) !important; }
+.status-line strong { color: var(--gold); font-weight: 500; }
+@media (min-width: 981px) { .principles-5 { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
+.principle h3:last-child { margin: 0; font-size: 1.05rem; line-height: 1.55; }
+
 /* ---------- Footer ---------- */
 .site-footer { padding-block: 2rem 3rem; border-top: 1px solid var(--line); text-align: center; }
 .motto { margin: 0 0 1rem; font-family: var(--head); letter-spacing: .28em; color: var(--gold); }
