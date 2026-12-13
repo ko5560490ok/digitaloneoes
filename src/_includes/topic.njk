@@ -4,12 +4,13 @@ layout: base.njk
 {#- หน้ารายละเอียดหัวข้อ
     front matter ที่ใช้ได้:
       eyebrow: ข้อความเล็กเหนือชื่อหน้า (ไม่ใส่ = ใช้ "Since 2014" ถ้ามี)
-      wide: true = เนื้อหาเต็มความกว้าง สำหรับหน้าที่มีภาพประกอบ (ไม่ใส่ = กรอบอ่านแคบ) -#}
+      wide: true = เนื้อหาเต็มความกว้าง สำหรับหน้าที่มีภาพประกอบ (ไม่ใส่ = กรอบอ่านแคบ)
+      title, summary, pageIcon: สำหรับหน้าที่ไม่ใช่หัวข้อใน site.topics เช่น หน้าติดต่อเรา -#}
 {%- set ui = site.ui[lang] -%}
 {%- set topic = null -%}
 {%- for t in site.topics %}{% if t.key == key %}{% set topic = t %}{% endif %}{% endfor -%}
 <section class="page-hero container">
-  <span class="node-icon{% if topic.planned %} node-icon-planned{% endif %}"><svg width="32" height="32" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke-width="1.5">{{ topic.icon | safe }}</svg></span>
+  <span class="node-icon{% if topic.planned %} node-icon-planned{% endif %}"><svg width="32" height="32" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke-width="1.5">{{ (topic.icon if topic else pageIcon) | safe }}</svg></span>
   {%- if eyebrow or topic.since %}
   <p class="eyebrow">{{ eyebrow or (topic.since | upper) }}</p>
   {%- endif %}

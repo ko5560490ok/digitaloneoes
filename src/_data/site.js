@@ -106,6 +106,7 @@ export default {
     th: {
       tagline: "Knowledge • Research • A Better Tomorrow",
       home: "หน้าแรก",
+      contact: "ติดต่อเรา",
       langSwitch: "EN",
       explore: "สำรวจเส้นทางของเรา",
       readVision: "อ่านวิสัยทัศน์",
@@ -122,6 +123,7 @@ export default {
     en: {
       tagline: "Knowledge • Research • A Better Tomorrow",
       home: "Home",
+      contact: "Contact",
       langSwitch: "ไทย",
       explore: "Explore our journey",
       readVision: "Read our vision",
