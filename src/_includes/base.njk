@@ -1,0 +1,48 @@
+{%- set ui = site.ui[lang] -%}
+{%- set otherLang = "th" if lang == "en" else "en" -%}
+<!DOCTYPE html>
+<html lang="{{ lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if key != "home" %}{{ title }} | {% endif %}{{ site.name }}</title>
+  <meta name="description" content="{{ summary }}">
+  {%- if site.noindex %}
+  <meta name="robots" content="noindex">
+  {%- endif %}
+  <link rel="alternate" hreflang="th" href="{{ site.url }}{{ key | pageUrl('th') }}">
+  <link rel="alternate" hreflang="en" href="{{ site.url }}{{ key | pageUrl('en') }}">
+  <link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="{{ 'home' | pageUrl(lang) }}" class="brand">
+        <span class="brand-name">{{ site.name }}</span>
+        <span class="brand-tagline">{{ ui.tagline }}</span>
+      </a>
+      <nav class="nav">
+        <a href="{{ 'home' | pageUrl(lang) }}"{% if key == "home" %} aria-current="page"{% endif %}>{{ ui.home }}</a>
+        {%- for t in site.topics %}
+        <a href="{{ t.key | pageUrl(lang) }}"{% if key == t.key %} aria-current="page"{% endif %}>{{ t[lang].title }}</a>
+        {%- endfor %}
+        <a href="{{ key | pageUrl(otherLang) }}" class="lang-switch" hreflang="{{ otherLang }}">{{ ui.langSwitch }}</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    {{ content | safe }}
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="motto">KNOWLEDGE • INNOVATION • SHARED PROSPERITY</p>
+      <p class="disclaimer">{{ ui.disclaimer }}</p>
+      <p class="copyright">© 2026 {{ site.name }}</p>
+    </div>
+  </footer>
+
+</body>
+</html>

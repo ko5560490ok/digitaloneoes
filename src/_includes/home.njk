@@ -1,0 +1,36 @@
+---
+layout: base.njk
+---
+{%- set ui = site.ui[lang] -%}
+<section class="hero">
+  <div class="container">
+    <h1 class="hero-title">Digital <span>One</span></h1>
+    <p class="hero-motto">
+      <span>One World</span><span>One Order</span><span>One Money</span><span>One Currency</span>
+    </p>
+    <p class="lead">{{ heroText }}</p>
+    <a href="#topics" class="button">{{ ui.explore }} →</a>
+  </div>
+</section>
+
+<section id="topics" class="section">
+  <div class="container">
+    <div class="cards">
+      {%- for t in site.topics %}
+      <a class="card" href="{{ t.key | pageUrl(lang) }}">
+        <h2>{{ t[lang].title }}{% if t[lang].since %} <small>({{ t[lang].since }})</small>{% endif %}</h2>
+        <p>{{ t[lang].summary }}</p>
+        <span class="card-more">{{ ui.readMore }} →</span>
+      </a>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+{%- if content | trim %}
+<section class="section">
+  <div class="container narrow prose">
+    {{ content | safe }}
+  </div>
+</section>
+{%- endif %}

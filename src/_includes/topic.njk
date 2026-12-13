@@ -1,0 +1,24 @@
+---
+layout: base.njk
+---
+{%- set ui = site.ui[lang] -%}
+{%- set topic = null -%}
+{%- for t in site.topics %}{% if t.key == key %}{% set topic = t %}{% endif %}{% endfor -%}
+<section class="page-hero">
+  <div class="container narrow">
+    <h1>{{ title }}</h1>
+    {%- if topic and topic[lang].since %}
+    <p class="since">{{ topic[lang].since }}</p>
+    {%- endif %}
+    <p class="lead">{{ summary }}</p>
+  </div>
+</section>
+
+<article class="section">
+  <div class="container narrow prose">
+    {%- if topic and topic.planned %}
+    <p class="notice">{{ ui.planned }}</p>
+    {%- endif %}
+    {{ content | safe }}
+  </div>
+</article>
