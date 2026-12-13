@@ -3,14 +3,7 @@ layout: base.njk
 ---
 {%- set ui = site.ui[lang] -%}
 <section class="hero container">
-  <svg class="hero-orbits" viewBox="0 0 980 520" aria-hidden="true" fill="none">
-    <ellipse cx="490" cy="260" rx="470" ry="150" stroke="#4aa8ff" stroke-opacity=".5"/>
-    <ellipse cx="490" cy="260" rx="380" ry="210" transform="rotate(-14 490 260)" stroke="#ffc94a" stroke-opacity=".7" stroke-width="1.5"/>
-    <ellipse cx="490" cy="260" rx="300" ry="240" transform="rotate(22 490 260)" stroke="#4aa8ff" stroke-opacity=".35"/>
-    <circle cx="858" cy="168" r="6" fill="#ffd34d"/>
-    <circle cx="140" cy="330" r="5" fill="#8cc8ff"/>
-    <circle cx="610" cy="40" r="4" fill="#8cc8ff"/>
-  </svg>
+  {% include "art/orbits.njk" %}
   <div class="hero-inner">
     <h1 class="hero-title">Digital <span>One</span></h1>
     <p class="hero-motto"><span>One World</span> · <span>One Order</span> · <span>One Money</span> · <span>One Currency</span></p>

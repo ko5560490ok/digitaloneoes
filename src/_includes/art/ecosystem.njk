@@ -1,0 +1,22 @@
+{#- ภาพประกอบ: แผนภาพ One Ecosystem — ศูนย์กลาง + องค์ประกอบ 5 ส่วน (ป้ายตามภาษาของหน้า) -#}
+{%- if lang == "th" -%}
+{%- set labels = ["เทคโนโลยีทางการเงิน", "ระบบการชำระเงิน", "สินทรัพย์ดิจิทัล", "เครือข่ายธุรกิจ", "โครงสร้างพื้นฐาน"] -%}
+{%- set alt = "แผนภาพ One Ecosystem ที่เชื่อมโยงเทคโนโลยีทางการเงิน ระบบการชำระเงิน สินทรัพย์ดิจิทัล เครือข่ายธุรกิจ และโครงสร้างพื้นฐานเข้าด้วยกัน" -%}
+{%- else -%}
+{%- set labels = ["Financial technology", "Payment systems", "Digital assets", "Business networks", "Infrastructure"] -%}
+{%- set alt = "Diagram of One Ecosystem connecting financial technology, payment systems, digital assets, business networks and infrastructure" -%}
+{%- endif -%}
+{%- set pos = [[260, 52], [430, 168], [366, 346], [154, 346], [90, 168]] -%}
+<svg class="art" viewBox="0 0 520 400" role="img" aria-label="{{ alt }}" fill="none">
+  <circle cx="260" cy="205" r="150" stroke="#4aa8ff" stroke-opacity=".25" stroke-dasharray="4 8"/>
+  {%- for p in pos %}
+  <line x1="260" y1="205" x2="{{ p[0] }}" y2="{{ p[1] }}" stroke="#4aa8ff" stroke-opacity=".7" stroke-width="1.5"/>
+  {%- endfor %}
+  <circle cx="260" cy="205" r="66" fill="#0b2d7a" stroke="#ffc94a" stroke-width="2"/>
+  <text x="260" y="200" text-anchor="middle" fill="#ffffff" font-family="Kanit, sans-serif" font-size="19" font-weight="700">ONE</text>
+  <text x="260" y="222" text-anchor="middle" fill="#ffd34d" font-family="Kanit, sans-serif" font-size="15">ECOSYSTEM</text>
+  {%- for p in pos %}
+  <rect x="{{ p[0] - 80 }}" y="{{ p[1] - 20 }}" width="160" height="40" rx="20" fill="#071d55" stroke="#4aa8ff"/>
+  <text x="{{ p[0] }}" y="{{ p[1] + 5 }}" text-anchor="middle" fill="#e8eeff" font-family="IBM Plex Sans Thai, sans-serif" font-size="14">{{ labels[loop.index0] }}</text>
+  {%- endfor %}
+</svg>
