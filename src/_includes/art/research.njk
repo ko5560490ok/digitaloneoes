@@ -1,0 +1,10 @@
+{#- ตัวช่วยหน้า Research
+    src(label, url)  = แหล่งข้อมูลหนึ่งรายการ (ชื่อ + โดเมน) เปิดแท็บใหม่ ใช้ภายใน <ul class="src">
+    addr(address)    = ที่อยู่กระเป๋าเงิน ลิงก์ไป PolygonScan
+    nofollow = ลิงก์ไปเว็บภายนอกไม่ถือเป็นการรับรองเว็บนั้น -#}
+{%- macro src(label, url) -%}
+<li><a href="{{ url }}" target="_blank" rel="nofollow noopener noreferrer"><span>{{ label }}</span><small>{{ url | host }}</small></a></li>
+{%- endmacro -%}
+{%- macro addr(a) -%}
+<a class="addr" href="https://polygonscan.com/address/{{ a }}" target="_blank" rel="nofollow noopener noreferrer">{{ a }}</a>
+{%- endmacro -%}

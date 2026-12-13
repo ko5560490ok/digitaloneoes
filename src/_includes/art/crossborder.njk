@@ -1,0 +1,23 @@
+{#- ภาพประกอบ: ขั้นตอนการชำระเงินข้ามพรมแดน 4 ขั้น (ป้ายตามภาษา) -#}
+{%- if lang == "th" -%}
+{%- set steps = ["คำสั่งชำระเงิน", "การโอนเงิน", "แลกเปลี่ยนสกุลเงิน", "ชำระดุลขั้นสุดท้าย"] -%}
+{%- set ends = ["สถาบันการเงิน ประเทศ A", "สถาบันการเงิน ประเทศ B"] -%}
+{%- else -%}
+{%- set steps = ["Payment instruction", "Money transfer", "Currency exchange", "Final settlement"] -%}
+{%- set ends = ["Institution, country A", "Institution, country B"] -%}
+{%- endif -%}
+<svg class="art art-wide" viewBox="0 0 960 200" role="img" aria-label="{{ ends[0] }} → {{ steps | join(' → ') }} → {{ ends[1] }}" fill="none">
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#ffc94a"/></marker></defs>
+  <line x1="70" y1="100" x2="890" y2="100" stroke="#4aa8ff" stroke-width="2" stroke-dasharray="6 6"/>
+  <circle cx="60" cy="100" r="34" fill="#071d55" stroke="#4aa8ff" stroke-width="2"/><text x="60" y="106" text-anchor="middle" fill="#fff" font-family="Kanit,sans-serif" font-size="18">A</text>
+  <circle cx="900" cy="100" r="34" fill="#071d55" stroke="#ffc94a" stroke-width="2"/><text x="900" y="106" text-anchor="middle" fill="#fff" font-family="Kanit,sans-serif" font-size="18">B</text>
+  <text x="26" y="160" text-anchor="start" fill="#a9b8de" font-family="IBM Plex Sans Thai,sans-serif" font-size="13">{{ ends[0] }}</text>
+  <text x="934" y="160" text-anchor="end" fill="#a9b8de" font-family="IBM Plex Sans Thai,sans-serif" font-size="13">{{ ends[1] }}</text>
+  {%- for s in steps %}
+  {%- set x = 200 + loop.index0 * 187 %}
+  <rect x="{{ x - 78 }}" y="78" width="156" height="44" rx="22" fill="#0b2d7a" stroke="#4aa8ff"/>
+  <text x="{{ x }}" y="105" text-anchor="middle" fill="#e8eeff" font-family="IBM Plex Sans Thai,sans-serif" font-size="14">{{ s }}</text>
+  <text x="{{ x }}" y="62" text-anchor="middle" fill="#ffd34d" font-family="Kanit,sans-serif" font-size="13">0{{ loop.index }}</text>
+  {%- if not loop.last %}<line x1="{{ x + 80 }}" y1="100" x2="{{ x + 105 }}" y2="100" stroke="#ffc94a" stroke-width="2" marker-end="url(#ar)"/>{% endif %}
+  {%- endfor %}
+</svg>

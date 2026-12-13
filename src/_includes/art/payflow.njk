@@ -1,0 +1,27 @@
+{#- ภาพประกอบ: รูปแบบการชำระเงินที่มีการกล่าวถึง (สมมติฐาน ยังไม่ยืนยัน) DealShaker -> 50/50 -> DSP Pool -#}
+{%- if lang == "th" -%}
+{%- set t = {buyer: "การชำระเงินบน DealShaker", cash: "เงินสด 50%", oes: "Digital OES 50%", merchant: "ร้านค้า", pool: "DSP Pool", q: "ยังไม่ได้รับการยืนยัน", tag: "สมมติฐานสำหรับการศึกษา"} -%}
+{%- else -%}
+{%- set t = {buyer: "Payment on DealShaker", cash: "50% cash", oes: "50% Digital OES", merchant: "Merchant", pool: "DSP Pool", q: "Not yet verified", tag: "Research hypothesis"} -%}
+{%- endif -%}
+<svg class="art art-wide" viewBox="0 0 880 300" role="img" aria-label="{{ t.tag }}: {{ t.buyer }} → {{ t.cash }} → {{ t.merchant }}; {{ t.oes }} → {{ t.pool }} ({{ t.q }})" fill="none">
+  <defs><marker id="pa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8cc8ff"/></marker>
+  <marker id="pg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#ffc94a"/></marker></defs>
+  <rect x="20" y="120" width="210" height="60" rx="30" fill="#0b2d7a" stroke="#4aa8ff" stroke-width="2"/>
+  <text x="125" y="156" text-anchor="middle" fill="#fff" font-family="IBM Plex Sans Thai,sans-serif" font-size="15">{{ t.buyer }}</text>
+  <path d="M230 140 C 300 140, 300 70, 360 70" stroke="#8cc8ff" stroke-width="2" marker-end="url(#pa)"/>
+  <path d="M230 160 C 300 160, 300 230, 360 230" stroke="#ffc94a" stroke-width="2" stroke-dasharray="6 6" marker-end="url(#pg)"/>
+  <rect x="362" y="45" width="170" height="50" rx="25" fill="#071d55" stroke="#8cc8ff"/>
+  <text x="447" y="76" text-anchor="middle" fill="#e8eeff" font-family="IBM Plex Sans Thai,sans-serif" font-size="15">{{ t.cash }}</text>
+  <rect x="362" y="205" width="170" height="50" rx="25" fill="#071d55" stroke="#ffc94a" stroke-dasharray="5 4"/>
+  <text x="447" y="236" text-anchor="middle" fill="#ffd34d" font-family="IBM Plex Sans Thai,sans-serif" font-size="15">{{ t.oes }}</text>
+  <line x1="532" y1="70" x2="660" y2="70" stroke="#8cc8ff" stroke-width="2" marker-end="url(#pa)"/>
+  <line x1="532" y1="230" x2="660" y2="230" stroke="#ffc94a" stroke-width="2" stroke-dasharray="6 6" marker-end="url(#pg)"/>
+  <circle cx="596" cy="230" r="15" fill="#030a22" stroke="#ffc94a"/><text x="596" y="236" text-anchor="middle" fill="#ffd34d" font-family="Kanit,sans-serif" font-size="16">?</text>
+  <rect x="662" y="45" width="196" height="50" rx="25" fill="#0b2d7a" stroke="#4aa8ff"/>
+  <text x="760" y="76" text-anchor="middle" fill="#fff" font-family="IBM Plex Sans Thai,sans-serif" font-size="15">{{ t.merchant }}</text>
+  <rect x="662" y="205" width="196" height="50" rx="25" fill="#0b2d7a" stroke="#ffc94a" stroke-dasharray="5 4"/>
+  <text x="760" y="236" text-anchor="middle" fill="#fff" font-family="IBM Plex Sans Thai,sans-serif" font-size="15">{{ t.pool }}</text>
+  <text x="760" y="282" text-anchor="middle" fill="#ffc94a" font-family="IBM Plex Sans Thai,sans-serif" font-size="13">{{ t.q }}</text>
+  <text x="125" y="105" text-anchor="middle" fill="#ffc94a" font-family="Kanit,sans-serif" font-size="13" letter-spacing="1">{{ t.tag | upper }}</text>
+</svg>

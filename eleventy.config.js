@@ -8,6 +8,9 @@ export default function (eleventyConfig) {
     return key === "home" ? `${prefix}/` : `${prefix}/${key}/`;
   });
 
+  // ชื่อโดเมนจาก URL เช่น "https://www.bis.org/topic/" -> "bis.org" (ใช้ในรายการแหล่งข้อมูล)
+  eleventyConfig.addFilter("host", (url) => new URL(url).hostname.replace(/^www\d?\./, ""));
+
   return {
     dir: { input: "src", output: "_site" },
     markdownTemplateEngine: "njk",
