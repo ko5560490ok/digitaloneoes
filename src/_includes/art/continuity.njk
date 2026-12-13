@@ -1,0 +1,18 @@
+{#- ภาพประกอบ: ความต่อเนื่องระหว่างช่วงเวลา OneCoin -> OneLife -> ONE Ecosystem -> OES
+    เส้นประ + "?" = ความเชื่อมโยงยังไม่ได้รับการพิสูจน์ (ตามหัวข้อ 1.4) -#}
+{%- if lang == "th" -%}{%- set q = "ความต่อเนื่องทางกฎหมายและเทคโนโลยี ยังต้องอาศัยหลักฐานเพิ่มเติม" -%}
+{%- else -%}{%- set q = "Legal and technological continuity requires further evidence" -%}{%- endif -%}
+{%- set names = ["OneCoin", "OneLife", "ONE Ecosystem", "OES"] -%}
+<svg class="art art-wide" viewBox="0 0 900 190" role="img" aria-label="{{ names | join(' ? ') }} — {{ q }}" fill="none">
+  {%- for n in names %}
+  {%- set x = 110 + loop.index0 * 227 %}
+  <circle cx="{{ x }}" cy="80" r="{{ 56 if loop.last else 50 }}" fill="#071d55" stroke="{{ '#ffc94a' if loop.last else '#4aa8ff' }}" stroke-width="2"/>
+  <text x="{{ x }}" y="86" text-anchor="middle" fill="#fff" font-family="Kanit,sans-serif" font-size="{{ 15 if n | length > 8 else 18 }}">{{ n }}</text>
+  {%- if not loop.last %}
+  <line x1="{{ x + 56 }}" y1="80" x2="{{ x + 165 }}" y2="80" stroke="#ffc94a" stroke-width="2" stroke-dasharray="6 6"/>
+  <circle cx="{{ x + 113 }}" cy="80" r="15" fill="#030a22" stroke="#ffc94a"/>
+  <text x="{{ x + 113 }}" y="86" text-anchor="middle" fill="#ffd34d" font-family="Kanit,sans-serif" font-size="16">?</text>
+  {%- endif %}
+  {%- endfor %}
+  <text x="450" y="172" text-anchor="middle" fill="#ffc94a" font-family="IBM Plex Sans Thai,sans-serif" font-size="15">{{ q }}</text>
+</svg>

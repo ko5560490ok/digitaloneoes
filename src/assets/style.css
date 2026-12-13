@@ -536,6 +536,38 @@ a.model:hover { box-shadow: 0 0 24px rgba(74, 168, 255, .45); }
 .questions li { counter-increment: q; position: relative; padding: 1rem 1rem 1rem 3.4rem; border: 1px solid rgba(90, 170, 255, .35); border-radius: 14px; background: rgba(10, 34, 98, .45); line-height: 1.5; }
 .questions li::before { content: counter(q); position: absolute; left: 1rem; top: .9rem; width: 1.7rem; height: 1.7rem; border-radius: 50%; display: flex; align-items: center; justify-content: center; border: 1px solid var(--gold-text); font-family: var(--head); font-size: .9rem; color: var(--gold); }
 
+/* ---------- หน้า OES History ---------- */
+.facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: .8rem; margin: 1rem 0 1.25rem; }
+.fact { padding: 1rem 1.1rem; border-radius: 14px; border: 1px solid rgba(90, 170, 255, .45); background: rgba(10, 34, 98, .55); }
+.fact b { display: block; font-family: var(--head); font-size: 1.35rem; color: var(--gold); }
+.fact span { font-size: .9rem; color: var(--muted); }
+.compare { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin: 1rem 0 1.25rem; }
+.compare > div { padding: 1.2rem 1.3rem; border-radius: 16px; background: rgba(6, 22, 66, .6); border: 1px solid rgba(90, 170, 255, .45); }
+.compare > div:last-child { border: 1px dashed var(--gold-text); }
+.compare .chips { margin-top: .6rem; }
+
+.chrono { list-style: none; margin: 1.25rem 0 0; padding: 0; position: relative; display: grid; gap: .9rem; }
+.chrono::before { content: ""; position: absolute; left: 118px; top: .5rem; bottom: .5rem; width: 2px; background: linear-gradient(180deg, var(--blue), var(--gold-text)); }
+.chrono li { display: grid; grid-template-columns: 100px 36px 1fr; align-items: start; }
+.chrono time { padding-top: .1rem; text-align: right; font-family: var(--head); color: var(--gold); line-height: 1.35; }
+.chrono li::after { content: ""; grid-column: 2; grid-row: 1; justify-self: center; width: 14px; height: 14px; margin-top: .3rem; border-radius: 50%; background: var(--node-bg); border: 3px solid var(--blue); position: relative; z-index: 1; }
+.chrono .ch-legal::after { border-color: var(--gold-text); }
+.chrono .ch-oe::after { border-color: #9be7c4; }
+.chrono div { grid-column: 3; grid-row: 1; padding: .7rem 1rem; border-radius: 12px; background: rgba(10, 34, 98, .5); border: 1px solid rgba(90, 170, 255, .3); font-size: .95rem; line-height: 1.5; }
+.ch-tag { display: inline-block; margin-right: .5rem; padding: .05rem .55rem; border-radius: 999px; font-size: .75rem; border: 1px solid rgba(140, 200, 255, .6); color: var(--blue-soft); }
+.ch-legal .ch-tag { border-color: rgba(255, 201, 74, .7); color: var(--gold); }
+.ch-oe .ch-tag { border-color: rgba(155, 231, 196, .7); color: #9be7c4; }
+.legend { display: flex; flex-wrap: wrap; gap: .6rem; margin: .5rem 0 0; font-size: .85rem; color: var(--muted); }
+
+.group-head { display: flex; align-items: baseline; flex-wrap: wrap; gap: .5rem 1rem; margin: 2.5rem 0 .5rem; }
+.group-head h3 { margin: 0; font-family: var(--head); font-weight: 500; font-size: 1.3rem; color: #fff; }
+.group-head span { font-size: .9rem; color: var(--faint); }
+.person .badge { font-size: 1rem; }
+.person-role { margin-top: -.3rem !important; font-family: var(--head); font-size: .92rem !important; color: var(--gold) !important; }
+.person-status { align-self: flex-start; margin: 0 0 .9rem; padding: .3rem .8rem; border-radius: 999px; font-size: .8rem; border: 1px solid rgba(255, 201, 74, .7); color: var(--gold); }
+.person-status-info { border-color: rgba(140, 200, 255, .6); color: var(--blue-soft); }
+.person .src { margin-top: auto; }
+
 /* ---------- Footer ---------- */
 .site-footer { padding-block: 2rem 3rem; border-top: 1px solid var(--line); text-align: center; }
 .motto { margin: 0 0 1rem; font-family: var(--head); letter-spacing: .28em; color: var(--gold); }
@@ -562,6 +594,12 @@ a.model:hover { box-shadow: 0 0 24px rgba(74, 168, 255, .45); }
   .ladder { grid-template-columns: minmax(0, 1fr); }
   .ladder li { flex-direction: row; align-items: center; }
   .pillars-6 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .compare { grid-template-columns: minmax(0, 1fr); }
+  .chrono::before { left: 7px; }
+  .chrono li { grid-template-columns: 16px 1fr; column-gap: .9rem; }
+  .chrono li::after { grid-column: 1; margin-top: .25rem; }
+  .chrono time { grid-column: 2; grid-row: 1; text-align: left; }
+  .chrono div { grid-column: 2; grid-row: 2; margin-top: .3rem; }
 }
 @media (max-width: 560px) {
   .hero { padding-block: 3.5rem 4rem; }
