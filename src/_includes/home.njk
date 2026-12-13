@@ -2,35 +2,53 @@
 layout: base.njk
 ---
 {%- set ui = site.ui[lang] -%}
-<section class="hero">
-  <div class="container">
+<section class="hero container">
+  <svg class="hero-orbits" viewBox="0 0 980 520" aria-hidden="true" fill="none">
+    <ellipse cx="490" cy="260" rx="470" ry="150" stroke="#4aa8ff" stroke-opacity=".5"/>
+    <ellipse cx="490" cy="260" rx="380" ry="210" transform="rotate(-14 490 260)" stroke="#ffc94a" stroke-opacity=".7" stroke-width="1.5"/>
+    <ellipse cx="490" cy="260" rx="300" ry="240" transform="rotate(22 490 260)" stroke="#4aa8ff" stroke-opacity=".35"/>
+    <circle cx="858" cy="168" r="6" fill="#ffd34d"/>
+    <circle cx="140" cy="330" r="5" fill="#8cc8ff"/>
+    <circle cx="610" cy="40" r="4" fill="#8cc8ff"/>
+  </svg>
+  <div class="hero-inner">
     <h1 class="hero-title">Digital <span>One</span></h1>
-    <p class="hero-motto">
-      <span>One World</span><span>One Order</span><span>One Money</span><span>One Currency</span>
-    </p>
+    <p class="hero-motto"><span>One World</span> · <span>One Order</span> · <span>One Money</span> · <span>One Currency</span></p>
     <p class="lead">{{ heroText }}</p>
-    <a href="#topics" class="button">{{ ui.explore }} →</a>
-  </div>
-</section>
-
-<section id="topics" class="section">
-  <div class="container">
-    <div class="cards">
-      {%- for t in site.topics %}
-      <a class="card" href="{{ t.key | pageUrl(lang) }}">
-        <h2>{{ t[lang].title }}{% if t[lang].since %} <small>({{ t[lang].since }})</small>{% endif %}</h2>
-        <p>{{ t[lang].summary }}</p>
-        <span class="card-more">{{ ui.readMore }} →</span>
-      </a>
-      {%- endfor %}
+    <div class="actions">
+      <a href="#journey" class="button button-gold">{{ ui.explore }}</a>
+      <a href="{{ 'vision' | pageUrl(lang) }}" class="button button-ghost">{{ ui.readVision }}</a>
     </div>
   </div>
 </section>
 
-{%- if content | trim %}
-<section class="section">
-  <div class="container narrow prose">
-    {{ content | safe }}
+<section id="journey" class="journey container">
+  <h2 class="section-title">{{ ui.journeyTitle }}</h2>
+  <p class="section-sub">{{ ui.journeySub }}</p>
+  <div class="journey-track">
+    {%- for t in site.topics %}
+    <a class="node{% if t.planned %} node-planned{% endif %}" href="{{ t.key | pageUrl(lang) }}">
+      <span class="node-icon"><svg width="32" height="32" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke-width="1.5">{{ t.icon | safe }}</svg></span>
+      <span class="node-meta">0{{ loop.index }}{% if t.since %} · {{ t.since | upper }}{% endif %}{% if t.planned %} · {{ ui.plannedBadge }}{% endif %}</span>
+      <span class="node-title">{{ t[lang].title }}</span>
+      <span class="node-text">{{ t[lang].short }}</span>
+    </a>
+    {%- endfor %}
   </div>
 </section>
-{%- endif %}
+
+<section class="container">
+  <a class="research-band" href="{{ 'research' | pageUrl(lang) }}">
+    <div class="research-copy">
+      <p class="eyebrow">SINCE 2014</p>
+      <h2>{{ ui.researchTitle }}</h2>
+      <p>{{ ui.researchText }}</p>
+      <span class="research-link">{{ ui.researchLink }} →</span>
+    </div>
+    <div class="chips">
+      {%- for c in ui.chips %}
+      <span class="chip{% if loop.last %} chip-gold{% endif %}">{{ c }}</span>
+      {%- endfor %}
+    </div>
+  </a>
+</section>

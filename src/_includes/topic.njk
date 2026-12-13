@@ -4,19 +4,18 @@ layout: base.njk
 {%- set ui = site.ui[lang] -%}
 {%- set topic = null -%}
 {%- for t in site.topics %}{% if t.key == key %}{% set topic = t %}{% endif %}{% endfor -%}
-<section class="page-hero">
-  <div class="container narrow">
-    <h1>{{ title }}</h1>
-    {%- if topic and topic[lang].since %}
-    <p class="since">{{ topic[lang].since }}</p>
-    {%- endif %}
-    <p class="lead">{{ summary }}</p>
-  </div>
+<section class="page-hero container">
+  <span class="node-icon{% if topic.planned %} node-icon-planned{% endif %}"><svg width="32" height="32" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke-width="1.5">{{ topic.icon | safe }}</svg></span>
+  {%- if topic.since %}
+  <p class="eyebrow">{{ topic.since | upper }}</p>
+  {%- endif %}
+  <h1>{{ title }}</h1>
+  <p class="lead">{{ summary }}</p>
 </section>
 
-<article class="section">
-  <div class="container narrow prose">
-    {%- if topic and topic.planned %}
+<article class="container">
+  <div class="prose panel">
+    {%- if topic.planned %}
     <p class="notice">{{ ui.planned }}</p>
     {%- endif %}
     {{ content | safe }}
