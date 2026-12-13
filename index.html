@@ -3,27 +3,81 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>digitaloneoes — เร็ว ๆ นี้</title>
+  <title>digitaloneoes</title>
+  <meta name="description" content="[ใส่คำอธิบายเว็บ 1 ประโยค สำหรับผลค้นหา Google]">
+  <!-- ลบบรรทัด noindex ออกเมื่อใส่เนื้อหาจริงแล้ว -->
   <meta name="robots" content="noindex">
-  <style>
-    body {
-      margin: 0;
-      min-height: 100vh;
-      display: grid;
-      place-items: center;
-      font-family: system-ui, -apple-system, "Segoe UI", "Noto Sans Thai", sans-serif;
-      background: #f7f7f5;
-      color: #222;
-      text-align: center;
-    }
-    h1 { font-size: 2rem; margin: 0 0 .5rem; }
-    p { margin: 0; color: #666; }
-  </style>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <main>
-    <h1>digitaloneoes</h1>
-    <p>เว็บไซต์กำลังจัดทำ เร็ว ๆ นี้</p>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="logo">digitaloneoes</a>
+      <nav>
+        <a href="#about">เกี่ยวกับเรา</a>
+        <a href="#services">บริการ</a>
+        <a href="#contact">ติดต่อ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <section class="hero">
+      <div class="container">
+        <h1>[พาดหัวหลัก: บอกว่าทำอะไร ให้ใคร]</h1>
+        <p class="lead">[ประโยครอง 1–2 บรรทัด ขยายความว่าทำไมต้องเลือกเรา]</p>
+        <a href="#contact" class="button">ติดต่อเรา</a>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container narrow">
+        <h2>เกี่ยวกับเรา</h2>
+        <p>[เล่าความเป็นมา ทำมานานแค่ไหน จุดเด่นคืออะไร ประมาณ 2–4 ประโยค]</p>
+      </div>
+    </section>
+
+    <section id="services" class="section alt">
+      <div class="container">
+        <h2>บริการ</h2>
+        <div class="cards">
+          <article class="card">
+            <h3>[บริการที่ 1]</h3>
+            <p>[รายละเอียดสั้น ๆ]</p>
+          </article>
+          <article class="card">
+            <h3>[บริการที่ 2]</h3>
+            <p>[รายละเอียดสั้น ๆ]</p>
+          </article>
+          <article class="card">
+            <h3>[บริการที่ 3]</h3>
+            <p>[รายละเอียดสั้น ๆ]</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container narrow">
+        <h2>ติดต่อเรา</h2>
+        <ul class="contact-list">
+          <li><strong>โทร:</strong> <a href="tel:+66000000000">[0xx-xxx-xxxx]</a></li>
+          <li><strong>LINE:</strong> <a href="https://line.me/R/ti/p/@xxxx">[@line-id]</a></li>
+          <li><strong>อีเมล:</strong> <a href="mailto:info@digitaloneoes.com">[อีเมล]</a></li>
+          <li><strong>ที่อยู่:</strong> [ที่อยู่ / เวลาทำการ]</li>
+        </ul>
+      </div>
+    </section>
+
   </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2026 digitaloneoes</p>
+    </div>
+  </footer>
+
 </body>
 </html>
