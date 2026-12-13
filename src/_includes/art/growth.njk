@@ -1,0 +1,20 @@
+{#- ภาพประกอบหน้า Company หัวข้อ 4: สามขั้นของการบริหารและการพัฒนา สรุปจากต้นฉบับ (ป้ายตามภาษาของหน้า) -#}
+{%- if lang == "th" -%}
+{%- set steps = [["ระบบบริหารจัดการ", "ที่มีประสิทธิภาพ"], ["การพัฒนา", "ความร่วมมือ"], ["รากฐานการเติบโต", "ในระยะยาว"]] -%}
+{%- else -%}
+{%- set steps = [["Effective", "management systems"], ["Encouraging", "collaboration"], ["A foundation for", "long-term growth"]] -%}
+{%- endif -%}
+<svg class="art art-wide" viewBox="0 0 900 230" role="img" aria-label="{{ steps[0] | join(' ') }} → {{ steps[1] | join(' ') }} → {{ steps[2] | join(' ') }}" fill="none">
+  <defs><marker id="gra" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4aa8ff"/></marker></defs>
+  <path d="M40 210 L860 30" stroke="#ffc94a" stroke-opacity=".25" stroke-width="2" stroke-dasharray="6 8"/>
+  {%- for s in steps %}
+  {%- set x = 30 + loop.index0 * 300 %}
+  {%- set y = 120 - loop.index0 * 40 %}
+  <rect x="{{ x }}" y="{{ y }}" width="240" height="90" rx="16" fill="{{ '#0b2a78' if loop.last else '#071d55' }}" stroke="{{ '#ffc94a' if loop.last else '#4aa8ff' }}" stroke-width="2"/>
+  <text x="{{ x + 120 }}" y="{{ y + 40 }}" text-anchor="middle" fill="#fff" font-family="IBM Plex Sans Thai,sans-serif" font-size="16">{{ s[0] }}</text>
+  <text x="{{ x + 120 }}" y="{{ y + 64 }}" text-anchor="middle" fill="#ffd34d" font-family="IBM Plex Sans Thai,sans-serif" font-size="15">{{ s[1] }}</text>
+  {%- if not loop.last %}
+  <line x1="{{ x + 244 }}" y1="{{ y + 45 }}" x2="{{ x + 296 }}" y2="{{ y + 5 }}" stroke="#4aa8ff" stroke-width="2" marker-end="url(#gra)"/>
+  {%- endif %}
+  {%- endfor %}
+</svg>

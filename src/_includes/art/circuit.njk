@@ -1,0 +1,20 @@
+{#- ภาพประกอบหน้า Company: แกนกลางบริษัทเชื่อมกับพันธสัญญา 3 ประการผ่านเส้นวงจร (ป้ายเป็นภาษาอังกฤษตามต้นฉบับทั้งสองภาษา) -#}
+{%- set labels = ["Innovation", "Technology", "Opportunity"] -%}
+{%- set pos = [[100, 110], [420, 110], [260, 330]] -%}
+<svg class="art" viewBox="0 0 520 400" role="img" aria-label="Digital One Company: Innovation • Technology • Opportunity" fill="none">
+  <circle cx="260" cy="200" r="170" stroke="#4aa8ff" stroke-opacity=".2" stroke-dasharray="4 8"/>
+  <path d="M100 110 H180 L215 160 M420 110 H340 L305 160 M260 330 V262" stroke="#4aa8ff" stroke-opacity=".75" stroke-width="2"/>
+  <path d="M60 200 H170 M350 200 H460" stroke="#4aa8ff" stroke-opacity=".35" stroke-dasharray="3 6"/>
+  <circle cx="60" cy="200" r="4" fill="#4aa8ff"/><circle cx="460" cy="200" r="4" fill="#4aa8ff"/>
+  <rect x="190" y="140" width="140" height="120" rx="16" fill="#0b2d7a" stroke="#ffc94a" stroke-width="2"/>
+  {%- for i in range(0, 5) %}
+  <path d="M{{ 206 + i * 27 }} 140 v-12 M{{ 206 + i * 27 }} 260 v12" stroke="#ffc94a" stroke-opacity=".7" stroke-width="2"/>
+  {%- endfor %}
+  <text x="260" y="196" text-anchor="middle" fill="#ffffff" font-family="Kanit, sans-serif" font-size="19" font-weight="700">DIGITAL ONE</text>
+  <text x="260" y="220" text-anchor="middle" fill="#ffd34d" font-family="Kanit, sans-serif" font-size="15" letter-spacing="2">COMPANY</text>
+  {%- for p in pos %}
+  <circle cx="{{ p[0] }}" cy="{{ p[1] }}" r="24" fill="#071d55" stroke="#ffc94a" stroke-width="2"/>
+  <circle cx="{{ p[0] }}" cy="{{ p[1] }}" r="6" fill="#ffd34d"/>
+  <text x="{{ p[0] }}" y="{{ p[1] - 36 if loop.index0 < 2 else p[1] + 48 }}" text-anchor="middle" fill="#e8eeff" font-family="IBM Plex Sans Thai, sans-serif" font-size="15">{{ labels[loop.index0] }}</text>
+  {%- endfor %}
+</svg>
