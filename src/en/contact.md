@@ -12,7 +12,7 @@ pageIcon: '<path d="M4 6h16v12H4z"/><path d="M4.5 6.5l7.5 6 7.5-6"/>'
 <div class="contact-person">
 <img class="contact-photo" src="/assets/img/contact-ko.jpg" width="380" height="380" alt="Photograph of Mr. Krittanai Temsapphaibun">
 <h2>Mr. Krittanai Temsapphaibun (Ko)</h2>
-<p class="contact-brand">DIGITAL ONE</p>
+<p class="contact-brand">DIGITAL ONE OES</p>
 </div>
 <div class="contact-info">
 <p class="contact-intro">For further information about Digital One, please contact us through the following channels.</p>

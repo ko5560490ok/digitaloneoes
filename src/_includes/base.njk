@@ -16,6 +16,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kanit:wght@500;700&family=IBM+Plex+Sans+Thai:wght@400;600&display=swap">
   <link rel="stylesheet" href="/assets/style.css">
+  <script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
 
@@ -27,7 +28,8 @@
         <span class="brand-tagline">{{ ui.tagline }}</span>
       </span>
     </a>
-    <nav class="nav">
+    <button class="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="{{ ui.menu }}"><span></span><span></span><span></span></button>
+    <nav class="nav" id="site-nav">
       <a href="{{ 'home' | pageUrl(lang) }}"{% if key == "home" %} aria-current="page"{% endif %}>{{ ui.home }}</a>
       {%- for t in site.topics %}
       <a href="{{ t.key | pageUrl(lang) }}"{% if key == t.key %} aria-current="page"{% endif %}>{{ t[lang].nav }}</a>
@@ -46,6 +48,21 @@
     <p class="disclaimer">{{ ui.disclaimer }}</p>
     <p class="copyright">© 2026 {{ site.name }}</p>
   </footer>
+
+  <script>
+    // เมนูขีด 3 ขีดบนจอมือถือ: กดเพื่อเปิด/ปิด, กด Esc หรือคลิกนอกเมนูเพื่อปิด
+    (function () {
+      var header = document.querySelector(".site-header");
+      var btn = header.querySelector(".nav-toggle");
+      function setOpen(open) {
+        header.classList.toggle("nav-open", open);
+        btn.setAttribute("aria-expanded", open ? "true" : "false");
+      }
+      btn.addEventListener("click", function () { setOpen(!header.classList.contains("nav-open")); });
+      document.addEventListener("keydown", function (e) { if (e.key === "Escape") setOpen(false); });
+      document.addEventListener("click", function (e) { if (!header.contains(e.target)) setOpen(false); });
+    })();
+  </script>
 
 </body>
 </html>

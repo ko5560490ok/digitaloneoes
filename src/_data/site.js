@@ -9,7 +9,7 @@
 //   icon    = เส้น SVG ของไอคอน (viewBox 0 0 24 24)
 
 export default {
-  name: "Digital One",
+  name: "Digital One OES",
   url: "https://digitaloneoes.com",
 
   // true = บอก Google ยังไม่ให้เก็บเว็บ เปลี่ยนเป็น false เมื่อเนื้อหาจริงครบแล้ว
@@ -107,6 +107,7 @@ export default {
       tagline: "Knowledge • Research • A Better Tomorrow",
       home: "หน้าแรก",
       contact: "ติดต่อเรา",
+      menu: "เมนู",
       langSwitch: "EN",
       explore: "สำรวจเส้นทางของเรา",
       readVision: "อ่านวิสัยทัศน์",
@@ -124,6 +125,7 @@ export default {
       tagline: "Knowledge • Research • A Better Tomorrow",
       home: "Home",
       contact: "Contact",
+      menu: "Menu",
       langSwitch: "ไทย",
       explore: "Explore our journey",
       readVision: "Read our vision",
