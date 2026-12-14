@@ -26,6 +26,7 @@ wide: true
 <a href="#s10"><b>10</b>อนาคตของระบบการเงินโลก</a>
 <a href="#s11"><b>11</b>แนวทางการวิจัย</a>
 <a href="#s12" class="toc-gold"><b>12</b>DSP Pool และ DealShaker</a>
+<a href="#s13" class="toc-gold"><b>13</b>Polygon และการเงินดิจิทัล</a>
 </nav>
 
 <section class="rs" id="s1">
@@ -359,6 +360,32 @@ wide: true
 {{ src("SWIFT", "https://www.swift.com/") }}
 {{ src("Bank of Thailand", "https://www.bot.or.th/") }}
 </ul>
+<div class="detail detail-alt" id="r-cdp">
+<h3 class="rs-sub">9.3 CASE STUDY: CDP DIGITAL GREEN BOND ON POLYGON AND PONTES (2026)</h3>
+<p class="rs-tag">กรณีศึกษา: พันธบัตรสีเขียวดิจิทัลของ CDP บน Polygon และระบบชำระเงิน PONTES</p>
+<p>ในเดือนธันวาคม พ.ศ. 2569 Cassa Depositi e Prestiti (CDP) สถาบันการเงินเพื่อการพัฒนาของประเทศอิตาลี ได้ออกพันธบัตรสีเขียวดิจิทัล (Digital Green Bond) มูลค่า 100 ล้านยูโร โดยใช้เทคโนโลยี Distributed Ledger Technology (DLT) บนเครือข่าย Polygon และเชื่อมต่อกับระบบ PONTES ของ Eurosystem เพื่อชำระธุรกรรมด้วยเงินธนาคารกลาง (Central Bank Money)</p>
+<p>ธุรกรรมดังกล่าวถือเป็นการออกพันธบัตรสีเขียวดิจิทัลครั้งแรกในประเทศอิตาลีที่ชำระราคาโดยใช้เงินธนาคารกลางผ่านระบบ PONTES และเป็นอีกก้าวสำคัญของการนำเทคโนโลยี Blockchain มาใช้กับตลาดทุนและโครงสร้างพื้นฐานทางการเงินระดับสถาบัน</p>
+<div class="figure">{% include "art/greenbond.njk" %}</div>
+<p class="label">รายละเอียดของธุรกรรม</p>
+<div class="defs"><div><b>ผู้ออกพันธบัตร</b><span>Cassa Depositi e Prestiti (CDP), Italy</span></div><div><b>ประเภทสินทรัพย์</b><span>Digital Green Bond</span></div><div><b>มูลค่าการออก</b><span>100 ล้านยูโร</span></div><div><b>เครือข่าย Blockchain</b><span>Polygon</span></div><div><b>ระบบชำระเงิน</b><span>PONTES – Eurosystem</span></div><div><b>รูปแบบการชำระ</b><span>Central Bank Money</span></div><div><b>วันออกและชำระราคา</b><span>9 ธันวาคม 2026</span></div><div><b>อายุพันธบัตร</b><span>3 ปี</span></div><div><b>อัตราดอกเบี้ยคงที่</b><span>3.627% ต่อปี</span></div><div><b>วันครบกำหนด</b><span>9 ธันวาคม 2029</span></div></div>
+<p class="label">ประเด็นสำคัญที่ศึกษา</p>
+<ol class="questions"><li>การนำ Blockchain มาใช้ในการออกและบันทึกหลักทรัพย์ดิจิทัล</li><li>บทบาทของ Polygon ในฐานะโครงสร้างพื้นฐานสำหรับสินทรัพย์ทางการเงินแบบ Tokenized</li><li>การเชื่อมต่อระหว่างแพลตฟอร์ม DLT กับระบบชำระเงินของธนาคารกลาง</li><li>บทบาทของ PONTES และ Eurosystem ในการพัฒนาโครงสร้างพื้นฐานทางการเงินดิจิทัล</li><li>การพัฒนาตลาดทุนจากระบบหลักทรัพย์แบบดั้งเดิมสู่ Digital Securities และ Tokenized Assets</li><li>การใช้ Blockchain เพื่อเพิ่มความโปร่งใสและตรวจสอบการจัดสรรเงินทุนในโครงการด้านสิ่งแวดล้อม</li></ol>
+<p class="label">ความสำคัญต่อการศึกษาระบบการเงินโลก</p>
+<p>กรณีศึกษานี้แสดงให้เห็นถึงการนำเทคโนโลยี Blockchain และระบบการชำระเงินด้วยเงินธนาคารกลางมาทำงานร่วมกันในธุรกรรมตลาดทุนจริง โดยแยกบทบาทระหว่างโครงสร้างพื้นฐานสำหรับบันทึกและโอนสินทรัพย์ดิจิทัล กับโครงสร้างพื้นฐานสำหรับชำระเงินในระบบธนาคารกลาง</p>
+<p>ข้อมูลดังกล่าวเป็นส่วนหนึ่งของการศึกษาพัฒนาการของ Tokenization, Digital Financial Infrastructure และการเปลี่ยนผ่านของระบบการเงินโลก</p>
+<p class="label">ขอบเขตการตรวจสอบหลักฐาน</p>
+<p class="callout">การศึกษากรณีนี้เป็นการนำเสนอข้อเท็จจริงจากธุรกรรมที่มีการเปิดเผยต่อสาธารณะ โดยยังไม่มีข้อสรุปว่าธุรกรรมดังกล่าวมีความเกี่ยวข้องหรือเชื่อมโยงโดยตรงกับ ONE Ecosystem (OES) การตรวจสอบความเชื่อมโยงดังกล่าวจะต้องอาศัยเอกสารทางเทคนิค หลักฐานธุรกรรม และการยืนยันจากหน่วยงานที่เกี่ยวข้องโดยตรง</p>
+<p class="label">แหล่งข้อมูลและเอกสารอ้างอิง</p>
+<ul class="src src-row">
+{{ src("CDP – Official Press Release: Digital Green Bond €100 Million", "https://www.cdp.it/pages/en/comunicati-stampa/cdp-successfully-placed-the-first-digital-green-bond-in-italy?contentId=CSA184183") }}
+{{ src("CDP – Digital Green Bond 2026", "https://www.cdp.it/pages/en/investitori/obbligazioni/digital-bond/digital-green-bond-2026/") }}
+{{ src("Bank of Italy – PONTES: First Digital Green Bond Settlement in Italy", "https://www.bancaditalia.it/media/notizia/pontes-completato-il-primo-regolamento-di-un-digital-green-bond-in-italia/") }}
+{{ src("European Central Bank – Eurosystem Brings Central Bank Money to Tokenised Finance", "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260921~e754847a7b.en.html") }}
+{{ src("Borsa Italiana – CDP Digital Green Bond 2026", "https://www.borsaitaliana.it/borsa/speciali/digital-securities/dcm/IT0005788291.html") }}
+{{ src("BlockInvest – CDP Digital Green Bond and Polygon Infrastructure", "https://blockinvest.it/cdp-digital-bond-2026-green-digital-bond-blockinvest-pontes/") }}
+{{ src("Fitch Ratings – CDP’s Digital Bond Retains Conventional Credit Terms", "https://www.fitchratings.com/research/international-public-finance/cdps-digital-bond-retains-conventional-credit-terms-10-12-2026") }}
+</ul>
+</div>
 <p class="goal"><strong>เป้าหมายของการศึกษา:</strong> ทำความเข้าใจว่าระบบธนาคาร ระบบชำระเงิน CBDC Stablecoin และ Blockchain สามารถเชื่อมต่อหรือทำงานร่วมกันได้อย่างไร รวมถึงข้อจำกัดทางเทคนิค กฎหมาย และความปลอดภัย</p>
 </section>
 
@@ -511,15 +538,262 @@ wide: true
 </div>
 <p class="callout">การนำเสนอผลการศึกษาจะต้องแยกข้อเท็จจริง ข้อกล่าวอ้าง ข้อมูลที่อยู่ระหว่างการตรวจสอบ และข้อวิเคราะห์ออกจากกันอย่างชัดเจน โดยไม่สรุปความสัมพันธ์ทางเทคนิค การเงิน หรือองค์กรก่อนที่จะมีหลักฐานเพียงพอ</p>
 </div>
+
+<div class="detail detail-alt" id="r12-7">
+<h3 class="rs-sub">12.7 วัตถุประสงค์ของการศึกษา (Research Objective)</h3>
+<p>วัตถุประสงค์ของการศึกษาส่วนนี้คือการทำความเข้าใจ DSP Pool และ DealShaker ให้ชัดเจนยิ่งขึ้น ทั้งในด้านโครงสร้างทางเทคนิค รูปแบบการดำเนินงาน กลไกการชำระเงิน ความสัมพันธ์ระหว่างองค์กร และบทบาทที่อาจมีภายใน ONE Ecosystem</p>
+<p>Digital One OES จะไม่ตั้งสมมติฐานล่วงหน้าว่าธุรกรรมของ DealShaker ถูกส่งเข้าสู่ DSP Pool โดยอัตโนมัติ DSP Pool อยู่ภายใต้การควบคุมของบริษัทใดบริษัทหนึ่ง หรือสินทรัพย์ดิจิทัลที่เกี่ยวข้องทั้งหมดทำงานภายใต้กลไกทางการเงินเดียวกัน</p>
+<p>ข้อสรุปทุกประการจะต้องตั้งอยู่บนหลักฐานที่เพียงพอ สามารถตรวจสอบย้อนกลับได้ และได้รับการยืนยันจากแหล่งข้อมูลที่เป็นอิสระ</p>
+<p class="pull">หลักการสำคัญของการศึกษา คือ การเปิดกว้างต่อการค้นคว้า ตรวจสอบหลักฐานอย่างรอบคอบ แยกข้อกล่าวอ้างออกจากข้อเท็จจริง และยอมรับผลการศึกษาตามหลักฐานที่ปรากฏ ไม่ว่าผลลัพธ์จะออกมาในทิศทางใดก็ตาม</p>
+</div>
+</section>
+
+<section class="rs rs-case" id="s13">
+<header class="rs-head"><span class="rs-num">13</span><div><p class="rs-en">POLYGON AS A POTENTIAL CONNECTIVE INFRASTRUCTURE FOR THE DIGITAL FINANCIAL ECOSYSTEM</p><h2>Polygon as a Potential Connective Infrastructure for the Digital Financial Ecosystem</h2></div></header>
+<p class="case-flag">{{ icon("question", 22) }}<span>อยู่ระหว่างการศึกษา — ข้อมูลในหัวข้อนี้ยังไม่ได้รับการยืนยันอย่างเป็นอิสระ</span></p>
+<p>หัวข้อนี้มุ่งศึกษาบทบาทของ Polygon ในฐานะโครงสร้างพื้นฐานบล็อกเชนที่อาจรองรับและเชื่อมโยงกิจกรรมทางการเงินดิจิทัลในหลายระดับ ตั้งแต่การโอนสินทรัพย์ดิจิทัล Stablecoins ระบบชำระเงินข้ามพรมแดน กระเป๋าเงินดิจิทัล การแปลงสินทรัพย์ทางการเงินให้อยู่ในรูปแบบ Tokenized Assets ไปจนถึงโครงสร้างพื้นฐานสำหรับตลาดทุนและระบบการเงินของสถาบัน</p>
+<p>การศึกษาครอบคลุม Polygon PoS, Polygon CDK, Agglayer และ Open Money Stack รวมถึงการตรวจสอบธุรกรรม Smart Contracts, Token Contracts, Wallet Addresses และ Liquidity Pools บนเครือข่าย Polygon</p>
+<p>นอกจากนี้ ยังมุ่งตรวจสอบว่าโครงสร้างพื้นฐานดังกล่าวมีความเกี่ยวข้องกับ ONE Ecosystem (OES) ในระดับใด โดยแยกข้อเท็จจริงที่ตรวจสอบได้ออกจากข้อสันนิษฐาน การปรากฏอยู่บนเครือข่ายเดียวกันหรือการใช้เทคโนโลยีประเภทเดียวกัน ไม่ถือเป็นหลักฐานยืนยันความร่วมมือหรือความสัมพันธ์ทางธุรกิจโดยตรง.</p>
+<div class="figure">{% include "art/polygon.njk" %}</div>
+<div class="detail" id="r13-1"><h3 class="rs-sub">13.1 POLYGON NETWORK ARCHITECTURE</h3>
+<p class="rs-tag">สถาปัตยกรรมและโครงสร้างเครือข่าย Polygon</p>
+<p>ศึกษาสถาปัตยกรรมของ Polygon และการทำงานของเครือข่าย โดยพิจารณา Polygon PoS กลไกการตรวจสอบธุรกรรม การยืนยันบล็อก การทำงานของ Smart Contracts ค่าธรรมเนียม เครือข่าย Validator และความสามารถในการรองรับธุรกรรมทางการเงิน</p>
+<p>ตรวจสอบบทบาทของเหรียญ POL ในระบบนิเวศ รวมถึงความแตกต่างระหว่าง Polygon PoS, Ethereum และเครือข่ายอื่นที่พัฒนาด้วยเทคโนโลยี Polygon เพื่อทำความเข้าใจขอบเขตการใช้งานด้านการเงินและสินทรัพย์ดิจิทัล.</p>
+<p class="label">แหล่งตรวจสอบ</p>
+<ul class="src src-row">
+{{ src("Polygon Documentation", "https://docs.polygon.technology/") }}
+{{ src("PolygonScan", "https://polygonscan.com/") }}
+{{ src("Polygon Staking", "https://staking.polygon.technology/") }}
+{{ src("Polygon", "https://polygon.technology/") }}
+</ul>
+</div>
+<div class="detail" id="r13-2"><h3 class="rs-sub">13.2 POLYGON CDK, AGGLAYER AND CROSS-CHAIN INTEROPERABILITY</h3>
+<p class="rs-tag">Polygon CDK, Agglayer และการเชื่อมต่อระหว่างเครือข่าย</p>
+<p>ศึกษาบทบาทของ Polygon CDK ในการสร้างเครือข่ายบล็อกเชนที่กำหนดคุณสมบัติและรูปแบบการใช้งานได้ตามความต้องการขององค์กร รวมถึงการกำหนดสิทธิ์การเข้าถึงและการออกแบบเครือข่ายสำหรับสินทรัพย์ทางการเงิน</p>
+<p>ศึกษาการทำงานของ Agglayer ซึ่งเป็นโครงสร้างพื้นฐานด้านการเชื่อมต่อและการประสานงานระหว่างเครือข่าย โดยพิจารณา Zero-Knowledge Proofs การตรวจสอบการโอนสินทรัพย์ และการเชื่อมโยงสภาพคล่อง.</p>
+<p class="label">แหล่งตรวจสอบ</p>
+<ul class="src src-row">
+{{ src("Polygon CDK", "https://polygon.technology/chain-development-kit") }}
+{{ src("CDK Documentation", "https://docs.polygon.technology/cdk/") }}
+{{ src("Agglayer", "https://polygon.technology/agglayer") }}
+{{ src("Agglayer Documentation", "https://docs.agglayer.dev/") }}
+</ul>
+</div>
+<div class="detail" id="r13-3"><h3 class="rs-sub">13.3 POLYGON OPEN MONEY STACK AND PAYMENT INFRASTRUCTURE</h3>
+<p class="rs-tag">Open Money Stack และโครงสร้างพื้นฐานด้านการชำระเงิน</p>
+<p>ศึกษาการพัฒนา Polygon Open Money Stack ในฐานะชุดโครงสร้างพื้นฐานสำหรับการเคลื่อนย้ายเงินดิจิทัล โดยพิจารณาการเชื่อมต่อระหว่าง Stablecoins, Digital Wallets, ระบบรับและจ่ายเงิน การแปลงสกุลเงิน การเชื่อมต่อกับระบบธนาคาร และการชำระเงินข้ามพรมแดน</p>
+<p>ศึกษาว่าองค์ประกอบของ Open Money Stack มีบทบาทอย่างไรในการทำให้ธุรกิจ ผู้ให้บริการชำระเงิน และสถาบันการเงินสามารถใช้สินทรัพย์ดิจิทัลร่วมกับระบบการเงินเดิมได้.</p>
+<p class="label">แหล่งตรวจสอบ</p>
+<ul class="src src-row">
+{{ src("Polygon Ecosystem", "https://polygon.technology/ecosystem") }}
+{{ src("Polygon Customer Stories", "https://polygon.technology/customers") }}
+{{ src("Polygon", "https://polygon.technology/") }}
+</ul>
+</div>
+<div class="detail" id="r13-4"><h3 class="rs-sub">13.4 POLYGON WALLET INFRASTRUCTURE AND CUSTODY</h3>
+<p class="rs-tag">โครงสร้างกระเป๋าเงินดิจิทัลและระบบดูแลรักษาสินทรัพย์</p>
+<p>ศึกษาระบบกระเป๋าเงินที่รองรับ Polygon ทั้งแบบ Custodial และ Non-custodial รวมถึง Embedded Wallet, Wallet API, SDK, Private Key Management และโครงสร้างความปลอดภัยสำหรับองค์กร</p>
+<p>พิจารณาบทบาทของผู้ให้บริการ Wallet ในการจัดเก็บ โอน และบริหารสินทรัพย์ดิจิทัล ตลอดจนความสัมพันธ์ระหว่างกระเป๋าเงินของผู้ใช้งาน แพลตฟอร์มซื้อขาย และระบบการชำระเงิน.</p>
+<p class="label">แหล่งตรวจสอบ</p>
+<ul class="src src-row">
+{{ src("Polygon Wallets", "https://polygon.technology/wallets") }}
+{{ src("PolygonScan", "https://polygonscan.com/") }}
+{{ src("Trust Wallet", "https://trustwallet.com/") }}
+{{ src("MetaMask", "https://metamask.io/") }}
+</ul>
+</div>
+<div class="detail" id="r13-5"><h3 class="rs-sub">13.5 POLYGON AND GLOBAL FINANCIAL INSTITUTIONS</h3>
+<p class="rs-tag">Polygon กับสถาบันการเงินระดับโลก</p>
+<p>ศึกษาความร่วมมือ การทดลองใช้ และการนำ Polygon ไปประยุกต์ใช้โดยบริษัทและสถาบันที่ดำเนินธุรกิจด้านการเงิน การชำระเงิน และสินทรัพย์ดิจิทัล</p>
+<p>กรณีศึกษาที่ควรตรวจสอบ ได้แก่ Visa, Mastercard, Stripe, Revolut, BlackRock และองค์กรอื่น โดยจำแนกให้ชัดว่าเป็นการใช้งานจริง การทดลอง การประกาศความร่วมมือ หรือเพียงการกล่าวถึงในระบบนิเวศ</p>
+<p>กรณีสำคัญคือ Visa ประกาศเพิ่ม Polygon เข้าใน Global Stablecoin Settlement Program เมื่อ 29 เมษายน 2026.</p>
+<p class="label">แหล่งตรวจสอบ</p>
+<ul class="src src-row">
+{{ src("Visa Announcement", "https://corporate.visa.com/en/sites/visa-perspectives/newsroom/visa-expands-stablecoin-settlement-adds-five-blockchains.html") }}
+{{ src("Polygon–Visa", "https://polygon.technology/blog/visa-partners-can-now-settle-stablecoins-on-polygon") }}
+{{ src("Polygon Customers", "https://polygon.technology/customers") }}
+{{ src("BlackRock", "https://www.blackrock.com/") }}
+{{ src("Mastercard", "https://www.mastercard.com/") }}
+{{ src("Stripe", "https://stripe.com/") }}
+</ul>
+</div>
+<div class="detail" id="r13-6"><h3 class="rs-sub">13.6 CBDC AND CENTRAL BANK PAYMENT INFRASTRUCTURE</h3>
+<p class="rs-tag">CBDC และโครงสร้างพื้นฐานการชำระเงินของธนาคารกลาง</p>
+<p>ศึกษาพัฒนาการของ Central Bank Digital Currency (CBDC) ทั้ง Wholesale และ Retail รวมถึงระบบชำระเงินระหว่างสถาบันการเงิน การชำระราคาสินทรัพย์ดิจิทัล และโครงสร้างพื้นฐานที่เชื่อมโยงสินทรัพย์ดิจิทัลกับเงินธนาคารกลาง โดยให้ความสำคัญกับ BIS, ECB, Bank of Italy และธนาคารแห่งประเทศไทย</p>
+<p><strong>กรณีศึกษา CDP Digital Green Bond:</strong> เมื่อวันที่ 9 ธันวาคม 2026 Cassa Depositi e Prestiti (CDP) ของอิตาลีออก Digital Green Bond มูลค่า 100 ล้านยูโรบน Polygon อายุ 3 ปี อัตราดอกเบี้ยคงที่ 3.627% และครบกำหนด 9 ธันวาคม 2029</p>
+<p>การชำระราคาดำเนินการผ่าน PONTES ซึ่งเชื่อมแพลตฟอร์ม DLT เข้ากับ TARGET Services เพื่อชำระราคาเป็นเงินธนาคารกลาง CDP ทำหน้าที่เป็น DLT Registry Manager และ Market DLT Operator ผู้ซื้อในตลาดแรก ได้แก่ Banca MPS, BPER Banca และ Intesa Sanpaolo และ Banca Sella Holding เข้าซื้อบางส่วนภายหลัง</p>
+<p>ต้องแยกให้ชัดว่า Polygon เป็นเครือข่าย DLT สำหรับพันธบัตร ส่วน PONTES เป็นโครงสร้างพื้นฐานการชำระราคาของ Eurosystem ไม่ใช่ CBDC Token บน Polygon และกรณีนี้ไม่ได้พิสูจน์ว่า Polygon เป็นเครือข่ายของธนาคารกลาง.</p>
+<p class="label">แหล่งตรวจสอบ</p>
+<ul class="src src-row">
+{{ src("CDP Bond Details", "https://www.cdp.it/pages/en/investitori/obbligazioni/digital-bond/digital-green-bond-2026/") }}
+{{ src("CDP Press Release", "https://www.cdp.it/pages/en/comunicati-stampa/cdp-successfully-placed-the-first-digital-green-bond-in-italy?contentId=CSA184183") }}
+{{ src("Bank of Italy PONTES", "https://www.bancaditalia.it/media/notizia/pontes-completato-il-primo-regolamento-di-un-digital-green-bond-in-italia/") }}
+{{ src("CDP DLT Explorer", "https://dltexplorer.cdp.it/") }}
+{{ src("Borsa Italiana", "https://www.borsaitaliana.it/borsa/speciali/digital-securities/dcm/IT0005788291.html") }}
+{{ src("ECB TARGET", "https://www.ecb.europa.eu/paym/target/html/index.en.html") }}
+{{ src("BIS CBDC", "https://www.bis.org/about/bisih/topics/cbdc.htm") }}
+{{ src("Bank of Thailand", "https://www.bot.or.th/") }}
+</ul>
+</div>
+<div class="detail" id="r13-7"><h3 class="rs-sub">13.7 TOKENIZED ASSETS AND DIGITAL SECURITIES</h3>
+<p class="rs-tag">สินทรัพย์ Tokenized และหลักทรัพย์ดิจิทัล</p>
+<p>ศึกษาการแปลงสินทรัพย์ทางการเงินและสินทรัพย์ในโลกจริงให้อยู่ในรูปแบบ Tokenized Assets เช่น พันธบัตร หุ้น กองทุน อสังหาริมทรัพย์ และสินทรัพย์ที่มีหลักประกัน</p>
+<p>พิจารณากลไกการออก Token การลงทะเบียนผู้ถือครอง การโอนสิทธิ การชำระราคา การปฏิบัติตามกฎหมาย และระบบตรวจสอบข้อมูล โดยศึกษามาตรฐาน ERC-20, ERC-3643 และมาตรฐานอื่นที่เกี่ยวข้อง กรณี CDP Digital Green Bond เป็นตัวอย่างการออกหลักทรัพย์ดิจิทัลบน Polygon.</p>
+<p class="label">แหล่งตรวจสอบ</p>
+<ul class="src src-row">
+{{ src("ERC-3643", "https://www.erc3643.org/") }}
+{{ src("Ethereum EIPs", "https://eips.ethereum.org/") }}
+{{ src("ICMA", "https://www.icmagroup.org/") }}
+{{ src("DTCC", "https://www.dtcc.com/") }}
+{{ src("Polygon CDK", "https://polygon.technology/chain-development-kit") }}
+{{ src("CDP Explorer", "https://dltexplorer.cdp.it/") }}
+</ul>
+</div>
+<div class="detail" id="r13-8"><h3 class="rs-sub">13.8 STABLECOINS AND CROSS-BORDER SETTLEMENT</h3>
+<p class="rs-tag">Stablecoins และการชำระเงินข้ามพรมแดน</p>
+<p>ศึกษาบทบาทของ Stablecoins โดยพิจารณาการออกเหรียญ การบริหารเงินสำรอง การไถ่ถอน การกำกับดูแล และการนำไปใช้ในระบบชำระเงิน ตรวจสอบ Stablecoins บน Polygon เช่น USDC, USDT และ PayPal USD (PYUSD) รวมถึงการเชื่อมต่อกับผู้ให้บริการทางการเงิน</p>
+<p>กรณีศึกษาประกอบด้วย Visa Stablecoin Settlement และการเปิดให้ใช้งาน PYUSD บน Polygon ผ่าน Paxos ทั้งนี้ต้องแยก Stablecoin ที่ออกโดยเอกชนออกจาก Tokenized Bank Deposits และ CBDC.</p>
+<p class="label">แหล่งตรวจสอบ</p>
+<ul class="src src-row">
+{{ src("Tether", "https://tether.to/") }}
+{{ src("Circle", "https://www.circle.com/") }}
+{{ src("PayPal PYUSD", "https://www.paypal.com/us/digital-wallet/manage-money/crypto/pyusd") }}
+{{ src("Paxos", "https://www.paxos.com/") }}
+{{ src("PYUSD on Polygon", "https://polygon.technology/blog/paypal-usd-lands-on-polygon-chain-enabling-regulated-onchain-dollars-to-move-across-borders-in-one-integration") }}
+{{ src("Visa", "https://corporate.visa.com/en/sites/visa-perspectives/newsroom/visa-expands-stablecoin-settlement-adds-five-blockchains.html") }}
+</ul>
+</div>
+<div class="detail" id="r13-9"><h3 class="rs-sub">13.9 POLYGON WALLETS AND ADDRESS IDENTIFICATION</h3>
+<p class="rs-tag">การตรวจสอบกระเป๋าเงินและการระบุที่อยู่บน Polygon</p>
+<p>รวบรวมและตรวจสอบ Wallet Addresses ที่เกี่ยวข้องกับ Polygon โดยพิจารณาประวัติธุรกรรม การรับและโอน Token ความสัมพันธ์กับ Smart Contracts และรูปแบบการเคลื่อนย้ายสินทรัพย์</p>
+<p>การระบุว่า Wallet เป็นของบุคคล บริษัท หรือสถาบัน ต้องมีหลักฐานจากการเปิดเผยของเจ้าของ เอกสารทางการ หรือการยืนยันจากหน่วยงานที่เกี่ยวข้อง ธุรกรรมร่วมกันไม่เพียงพอที่จะสรุปว่าเป็นเจ้าของเดียวกันหรือเป็นพันธมิตร.</p>
+<p class="label">แหล่งตรวจสอบ</p>
+<ul class="src src-row">
+{{ src("PolygonScan", "https://polygonscan.com/") }}
+{{ src("Blockscout", "https://polygon.blockscout.com/") }}
+{{ src("DeBank", "https://debank.com/") }}
+{{ src("Arkham", "https://www.arkhamintelligence.com/") }}
+{{ src("Nansen", "https://www.nansen.ai/") }}
+</ul>
+</div>
+<div class="detail" id="r13-10"><h3 class="rs-sub">13.10 SMART CONTRACTS AND TOKEN IDENTIFICATION</h3>
+<p class="rs-tag">การตรวจสอบ Smart Contracts และการระบุ Token</p>
+<p>ศึกษาการสร้างและการทำงานของ Smart Contracts บน Polygon โดยตรวจสอบ Contract Address, Source Code, Contract Creator, Proxy Contract, Implementation Contract, Token Supply, Decimals, Holder Distribution และสิทธิของผู้ดูแลระบบ</p>
+<p>ตรวจสอบความแตกต่างระหว่าง Token ที่มีชื่อหรือ Symbol เหมือนกันแต่ใช้ Contract Address ต่างกัน เพื่อป้องกันการระบุสินทรัพย์ผิดประเภท.</p>
+<p class="label">แหล่งตรวจสอบ</p>
+<ul class="src src-row">
+{{ src("OES Token Contract", "https://polygonscan.com/address/0xb85cfa8fe6801dd77a2004836727eb58c8e883a7") }}
+{{ src("PolygonScan", "https://polygonscan.com/") }}
+{{ src("OpenZeppelin", "https://docs.openzeppelin.com/") }}
+{{ src("Ethereum EIPs", "https://eips.ethereum.org/") }}
+</ul>
+</div>
+<div class="detail" id="r13-11"><h3 class="rs-sub">13.11 OES WALLETS AND ON-CHAIN TRANSACTIONS</h3>
+<p class="rs-tag">กระเป๋าเงิน OES และธุรกรรมบนบล็อกเชน</p>
+<p>ศึกษาการใช้งาน OES บน Polygon โดยตรวจสอบ Token Contract, Wallet Addresses, การโอนเหรียญ ประวัติธุรกรรม การกระจายตัวของผู้ถือครอง และการเคลื่อนย้ายสินทรัพย์ระหว่างกระเป๋าเงิน</p>
+<div class="evidence"><div class="ev-box"><p class="label">OES Token Contract</p>{{ addr("0xb85cfa8fe6801dd77a2004836727eb58c8e883a7") }}</div><div class="ev-box"><p class="label">DSP Pooling Wallet ที่ต้องตรวจสอบเพิ่มเติม</p>{{ addr("0xb3E42663eDD83e56376201672905549fCD874817") }}</div></div>
+<p>ที่อยู่ DSP เป็นรายการสำหรับการตรวจสอบต่อ ไม่ถือเป็นหลักฐานยืนยันกรรมสิทธิ์หรือผู้ควบคุม Wallet จนกว่าจะมีข้อมูลอิสระสนับสนุน.</p>
+<p class="label">แหล่งตรวจสอบ</p>
+<ul class="src src-row">
+{{ src("OES Contract", "https://polygonscan.com/address/0xb85cfa8fe6801dd77a2004836727eb58c8e883a7") }}
+{{ src("DSP Wallet", "https://polygonscan.com/address/0xb3E42663eDD83e56376201672905549fCD874817") }}
+{{ src("DexPaprika OES Token", "https://dexpaprika.com/polygon/token/0xb85cfa8fe6801dd77a2004836727eb58c8e883a7") }}
+{{ src("PolygonScan", "https://polygonscan.com/") }}
+</ul>
+</div>
+<div class="detail" id="r13-12"><h3 class="rs-sub">13.12 DEX, LIQUIDITY POOLS AND TOKEN TRADING</h3>
+<p class="rs-tag">ตลาดซื้อขายแบบกระจายศูนย์และสภาพคล่องของ Token</p>
+<p>ศึกษาการซื้อขาย Token บน DEX ที่ทำงานบน Polygon รวมถึง Uniswap โดยตรวจสอบ Pool Contracts, Token Pairs, Liquidity, Trading Volume, จำนวนธุรกรรม และการเปลี่ยนแปลงสภาพคล่อง</p>
+<div class="evidence"><div class="ev-box"><p class="label">กรณีศึกษา OES/USDT0 Pool</p>{{ addr("0x41a9e59b4e757d00e17bda0250c1a81bdcfb8ade") }}</div><div class="ev-box"><p class="label">OES Token</p>{{ addr("0xb85cfa8fe6801dd77a2004836727eb58c8e883a7") }}</div></div>
+<p>DexPaprika snapshot วันที่ 11 ธันวาคม 2026 แสดงสภาพคล่องประมาณ 3.25 ดอลลาร์ ปริมาณซื้อขาย 24 ชั่วโมงประมาณ 541.01 ดอลลาร์ จาก 2 ธุรกรรม ตัวเลขนี้เป็น snapshot ของผู้ให้บริการ ณ เวลานั้น ไม่ใช่ข้อมูลถาวร</p>
+<div class="facts"><div class="fact"><b>≈ $3.25</b><span>สภาพคล่องของ Pool</span></div><div class="fact"><b>≈ $541.01</b><span>ปริมาณซื้อขาย 24 ชั่วโมง</span></div><div class="fact"><b>2</b><span>จำนวนธุรกรรมใน 24 ชั่วโมง</span></div><div class="fact"><b>11 ธ.ค. 2026</b><span>วันที่ของข้อมูลจาก DexPaprika</span></div></div>
+<p class="notice"><strong>ข้อควรระวัง:</strong> DexPaprika แสดง Token Address ฝั่ง USDT0 เป็น 0xc2132d05d31c914a87c6611c10748aeb04b58e8f ซึ่งเป็นที่อยู่ USDT บน Polygon ที่ต้องตรวจสอบชื่อ Token และผู้ออกอีกครั้ง ห้ามสรุปว่าเป็น USDT0 อย่างเป็นทางการจากชื่อบน DEX เพียงอย่างเดียว.</p>
+<p class="label">แหล่งตรวจสอบ</p>
+<ul class="src src-row">
+{{ src("DexPaprika Pool", "https://dexpaprika.com/polygon/pool/0x41a9e59b4e757d00e17bda0250c1a81bdcfb8ade") }}
+{{ src("DexPaprika OES Token", "https://dexpaprika.com/polygon/token/0xb85cfa8fe6801dd77a2004836727eb58c8e883a7") }}
+{{ src("DEX Screener", "https://dexscreener.com/") }}
+{{ src("GeckoTerminal", "https://www.geckoterminal.com/") }}
+{{ src("Uniswap", "https://app.uniswap.org/") }}
+{{ src("USDT0", "https://usdt0.to/") }}
+{{ src("Tether", "https://tether.to/") }}
+{{ src("Polygon USDT Contract", "https://polygonscan.com/token/0xc2132d05d31c914a87c6611c10748aeb04b58e8f") }}
+</ul>
+</div>
+<div class="detail" id="r13-13"><h3 class="rs-sub">13.13 BRIDGES, CROSS-CHAIN TRANSFERS AND LIQUIDITY MOVEMENT</h3>
+<p class="rs-tag">Bridge การโอนข้ามเครือข่าย และการเคลื่อนย้ายสภาพคล่อง</p>
+<p>ศึกษากลไกการโอนสินทรัพย์ระหว่าง Polygon กับ Blockchain อื่น โดยพิจารณา Bridge Contracts, Wrapped Assets, Liquidity Routing, Cross-chain Messaging และระบบตรวจสอบธุรกรรมระหว่างเครือข่าย</p>
+<p>ตรวจสอบว่า Token บน Polygon เป็นสินทรัพย์ Native, Wrapped หรือ Bridged Token และติดตามแหล่งที่มาและปลายทางเท่าที่ข้อมูลสาธารณะอนุญาต สำหรับ OES ให้ตรวจสอบ Transaction Hash, Contract Address, Bridge Events และ Wallet ปลายทางก่อนสรุป.</p>
+<p class="label">แหล่งตรวจสอบ</p>
+<ul class="src src-row">
+{{ src("Polygon Portal", "https://portal.polygon.technology/") }}
+{{ src("Polygon Documentation", "https://docs.polygon.technology/") }}
+{{ src("Agglayer", "https://polygon.technology/agglayer") }}
+{{ src("LayerZero", "https://layerzero.network/") }}
+{{ src("Wormhole", "https://wormhole.com/") }}
+{{ src("PolygonScan", "https://polygonscan.com/") }}
+</ul>
+</div>
+<div class="detail" id="r13-14"><h3 class="rs-sub">13.14 INSTITUTIONAL AND CROSS-PLATFORM CONNECTIONS</h3>
+<p class="rs-tag">การตรวจสอบความเชื่อมโยงระหว่างสถาบันและแพลตฟอร์มต่าง ๆ</p>
+<p>ศึกษาความสัมพันธ์ระหว่าง Polygon กับแพลตฟอร์มทางการเงิน บริษัทเทคโนโลยี ผู้ให้บริการชำระเงิน ผู้ให้บริการ Wallet และสถาบันการเงิน โดยใช้เอกสารทางการ ข่าวประชาสัมพันธ์ รายงานบริษัท ข้อมูล Smart Contracts และธุรกรรมบนบล็อกเชน</p>
+<p>กรณีศึกษา ได้แก่ Visa, HIFI, PYUSD/Paxos, T-REX Network, Ubyx, Trust Wallet, Stable.com และ CDP/PONTES โดยจำแนกแต่ละกรณีว่าเป็นการใช้งานจริง การพัฒนาโครงสร้างพื้นฐาน การทดลอง การประกาศความร่วมมือ หรือการเชื่อมต่อผ่านผู้ให้บริการรายอื่น.</p>
+<p class="label">แหล่งตรวจสอบ</p>
+<ul class="src src-row">
+{{ src("Polygon Customers", "https://polygon.technology/customers") }}
+{{ src("Visa", "https://corporate.visa.com/en/sites/visa-perspectives/newsroom/visa-expands-stablecoin-settlement-adds-five-blockchains.html") }}
+{{ src("HIFI", "https://www.polygon.technology/customers/hifi") }}
+{{ src("PYUSD", "https://polygon.technology/blog/paypal-usd-lands-on-polygon-chain-enabling-regulated-onchain-dollars-to-move-across-borders-in-one-integration") }}
+{{ src("T-REX Network", "https://polygon.technology/customers/t-rex-network") }}
+{{ src("Ubyx", "https://www.polygon.technology/customers/ubyx") }}
+{{ src("Trust Wallet", "https://www.polygon.technology/customers/trust-wallet") }}
+{{ src("Stable.com", "https://polygon.technology/blog/stable-com-polygon-bank-transfers") }}
+{{ src("CDP", "https://www.cdp.it/pages/en/investitori/obbligazioni/digital-bond/digital-green-bond-2026/") }}
+</ul>
+</div>
+<div class="detail detail-alt" id="r13-15"><h3 class="rs-sub">13.15 POTENTIAL CONNECTIONS BETWEEN OES AND THE GLOBAL FINANCIAL ECOSYSTEM</h3>
+<p class="rs-tag">การตรวจสอบความเป็นไปได้ของความเชื่อมโยงระหว่าง OES กับระบบนิเวศทางการเงินโลก</p>
+<p>ตรวจสอบว่า ONE Ecosystem (OES) มีความเชื่อมโยงกับโครงสร้างพื้นฐานทางการเงินดิจิทัลบน Polygon หรือไม่ และหากมี ความเชื่อมโยงอยู่ในระดับใด โดยพิจารณาการใช้ Polygon เป็นเครือข่ายของ OES, ความสัมพันธ์ระหว่าง Token Contract กับ Smart Contracts อื่น, การเคลื่อนย้าย OES ระหว่าง Wallet และ Liquidity Pools, ความเชื่อมโยงกับ Stablecoins และระบบชำระเงิน, Wallet หรือ Contract ที่มีหลักฐานเชื่อมโยงกับบริษัทหรือผู้ให้บริการทางการเงิน, Bridge และ Cross-chain Infrastructure ตลอดจนเอกสารทางกฎหมายและคำยืนยันจากองค์กร</p>
+<p>ต้องแยกความสัมพันธ์ทางเทคนิคออกจากความสัมพันธ์ทางธุรกิจและสถาบัน การที่ OES และ Token ของสถาบันอื่นอยู่บน Polygon ไม่ได้หมายความว่า Token เหล่านั้นมีความสัมพันธ์กันโดยอัตโนมัติ.</p>
+<p class="label">แหล่งตรวจสอบ</p>
+<ul class="src src-row">
+{{ src("OES Token Contract", "https://polygonscan.com/address/0xb85cfa8fe6801dd77a2004836727eb58c8e883a7") }}
+{{ src("OES Token Data", "https://dexpaprika.com/polygon/token/0xb85cfa8fe6801dd77a2004836727eb58c8e883a7") }}
+{{ src("OES Pool", "https://dexpaprika.com/polygon/pool/0x41a9e59b4e757d00e17bda0250c1a81bdcfb8ade") }}
+{{ src("DSP Wallet Reference", "https://polygonscan.com/address/0xb3E42663eDD83e56376201672905549fCD874817") }}
+{{ src("PolygonScan", "https://polygonscan.com/") }}
+{{ src("CDP Bond", "https://www.cdp.it/pages/en/investitori/obbligazioni/digital-bond/digital-green-bond-2026/") }}
+{{ src("Visa Announcement", "https://corporate.visa.com/en/sites/visa-perspectives/newsroom/visa-expands-stablecoin-settlement-adds-five-blockchains.html") }}
+</ul>
+</div>
+<div class="detail detail-alt" id="r13-16"><h3 class="rs-sub">13.16 ON-CHAIN FORENSICS, EVIDENCE VERIFICATION AND RESEARCH FINDINGS</h3>
+<p class="rs-tag">การตรวจสอบหลักฐานบนบล็อกเชนและการสรุปผลการศึกษา</p>
+<p>รวบรวมผลการตรวจสอบข้อมูลทั้งหมดให้ตรวจสอบย้อนกลับได้และแยกข้อเท็จจริงออกจากข้อสันนิษฐาน โดยดำเนินการผ่าน Official Documentation, Blockchain Evidence, Wallet Analysis, Contract Verification, Market Data Verification, Institutional Confirmation และ Cross-source Comparison</p>
+<p>ผลการศึกษาจำแนกเป็น 3 ระดับ ได้แก่ Verified Facts (ข้อเท็จจริงที่มีหลักฐานตรวจสอบได้), Supported Findings (ข้อค้นพบที่มีหลักฐานสนับสนุนแต่ยังมีข้อจำกัด) และ Unverified Hypotheses (ข้อสันนิษฐานที่ยังไม่มีหลักฐานเพียงพอ)</p>
+<div class="models"><div class="model">{{ icon("shield", 34) }}<b>Verified Facts</b><span>ข้อเท็จจริงที่มีหลักฐานตรวจสอบได้</span></div><div class="model">{{ icon("search", 34) }}<b>Supported Findings</b><span>ข้อค้นพบที่มีหลักฐานสนับสนุนแต่ยังมีข้อจำกัด</span></div><div class="model model-alt">{{ icon("question", 34) }}<b>Unverified Hypotheses</b><span>ข้อสันนิษฐานที่ยังไม่มีหลักฐานเพียงพอ</span></div></div>
+<p>การศึกษายอมรับผลการวิจัยทุกกรณี ไม่ว่าจะพบความเชื่อมโยงบางส่วน พบเพียงความสัมพันธ์ทางเทคนิค หรือไม่พบหลักฐานยืนยันความสัมพันธ์ระหว่าง OES กับโครงสร้างพื้นฐานทางการเงินโลก.</p>
+<p class="label">แหล่งตรวจสอบ</p>
+<ul class="src src-row">
+{{ src("PolygonScan", "https://polygonscan.com/") }}
+{{ src("Blockscout", "https://polygon.blockscout.com/") }}
+{{ src("DeBank", "https://debank.com/") }}
+{{ src("Arkham", "https://www.arkhamintelligence.com/") }}
+{{ src("Nansen", "https://www.nansen.ai/") }}
+{{ src("DEX Screener", "https://dexscreener.com/") }}
+{{ src("GeckoTerminal", "https://www.geckoterminal.com/") }}
+{{ src("DexPaprika", "https://dexpaprika.com/") }}
+{{ src("OpenZeppelin", "https://docs.openzeppelin.com/") }}
+{{ src("Ethereum EIPs", "https://eips.ethereum.org/") }}
+</ul>
+</div>
 </section>
 
 <section class="closing">
 {% include "art/orbits.njk" %}
 <div class="closing-inner">
-<p class="story-num">12.7 · วัตถุประสงค์ของการศึกษา (Research Objective)</p>
-<p>วัตถุประสงค์ของการศึกษาส่วนนี้คือการทำความเข้าใจ DSP Pool และ DealShaker ให้ชัดเจนยิ่งขึ้น ทั้งในด้านโครงสร้างทางเทคนิค รูปแบบการดำเนินงาน กลไกการชำระเงิน ความสัมพันธ์ระหว่างองค์กร และบทบาทที่อาจมีภายใน ONE Ecosystem</p>
-<p>Digital One OES จะไม่ตั้งสมมติฐานล่วงหน้าว่าธุรกรรมของ DealShaker ถูกส่งเข้าสู่ DSP Pool โดยอัตโนมัติ DSP Pool อยู่ภายใต้การควบคุมของบริษัทใดบริษัทหนึ่ง หรือสินทรัพย์ดิจิทัลที่เกี่ยวข้องทั้งหมดทำงานภายใต้กลไกทางการเงินเดียวกัน</p>
-<p>ข้อสรุปทุกประการจะต้องตั้งอยู่บนหลักฐานที่เพียงพอ สามารถตรวจสอบย้อนกลับได้ และได้รับการยืนยันจากแหล่งข้อมูลที่เป็นอิสระ</p>
-<p class="closing-final">หลักการสำคัญของการศึกษา คือ การเปิดกว้างต่อการค้นคว้า ตรวจสอบหลักฐานอย่างรอบคอบ แยกข้อกล่าวอ้างออกจากข้อเท็จจริง และยอมรับผลการศึกษาตามหลักฐานที่ปรากฏ ไม่ว่าผลลัพธ์จะออกมาในทิศทางใดก็ตาม</p>
+<p class="story-num">13 · หลักการวิจัย</p>
+<p>การศึกษาภายใต้หัวข้อที่ 13 ดำเนินการตามหลักความเป็นกลางทางวิชาการ โดยให้ความสำคัญกับหลักฐานที่ตรวจสอบย้อนกลับได้ ไม่ใช้ความคล้ายคลึงของเทคโนโลยีหรือการปรากฏบนเครือข่ายเดียวกันเป็นข้อสรุปเกี่ยวกับความร่วมมือระหว่างองค์กร</p>
+<p>ข้อมูลจากผู้พัฒนาแพลตฟอร์ม ผู้ให้บริการวิเคราะห์ข้อมูล และหน่วยงานอิสระจะถูกแยกประเภทและตรวจสอบไขว้กัน โดยเฉพาะข้อมูลธุรกรรมทางการเงิน Wallet Ownership และความสัมพันธ์ระหว่างองค์กร</p>
+<p class="closing-final">การศึกษานี้ไม่มีข้อสรุปล่วงหน้าว่า OES มีหรือไม่มีความเชื่อมโยงกับสถาบันการเงินระดับโลก แต่มีเป้าหมายเพื่อค้นหาข้อเท็จจริงผ่านเอกสาร เทคโนโลยี และหลักฐานบนบล็อกเชนที่ตรวจสอบได้.</p>
 </div>
 </section>

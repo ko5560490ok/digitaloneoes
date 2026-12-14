@@ -1,0 +1,32 @@
+{#- ภาพประกอบ Research หัวข้อ 13: องค์ประกอบของ Polygon -> การใช้งานด้านการเงิน; OES เชื่อมด้วยเส้นประ = ยังอยู่ระหว่างตรวจสอบ -#}
+{%- set th = lang == "th" -%}
+{%- set parts = [
+  ["Polygon PoS · POL", th and "เครือข่ายหลัก" or "Main network"],
+  ["Polygon CDK", th and "เครือข่ายเฉพาะองค์กร" or "Custom chains"],
+  ["Agglayer", th and "การเชื่อมต่อระหว่างเครือข่าย" or "Cross-chain connectivity"],
+  ["Open Money Stack", th and "การเคลื่อนย้ายเงินดิจิทัล" or "Digital money movement"]
+] -%}
+{%- set uses = ["Stablecoins", "Wallets", "Tokenized Assets", th and "ชำระเงินข้ามพรมแดน" or "Cross-border Payments", th and "สถาบันการเงิน" or "Institutions"] -%}
+{%- set oes = th and "ความเชื่อมโยงอยู่ระหว่างการตรวจสอบ" or "Connection under verification" -%}
+<svg class="art art-wide" viewBox="0 0 900 330" role="img" aria-label="Polygon PoS, Polygon CDK, Agglayer, Open Money Stack → Polygon → {{ uses | join(', ') }}; OES: {{ oes }}" fill="none">
+  {%- for p in parts %}
+  {%- set x = 20 + loop.index0 * 220 %}
+  <rect x="{{ x }}" y="16" width="200" height="72" rx="14" fill="#071d55" stroke="#4aa8ff" stroke-width="2"/>
+  <text x="{{ x + 100 }}" y="46" text-anchor="middle" fill="#fff" font-family="Kanit,sans-serif" font-size="16">{{ p[0] }}</text>
+  <text x="{{ x + 100 }}" y="70" text-anchor="middle" fill="#9cc4ff" font-family="IBM Plex Sans Thai,sans-serif" font-size="12">{{ p[1] }}</text>
+  <line x1="{{ x + 100 }}" y1="90" x2="{{ 330 + loop.index0 * 40 }}" y2="140" stroke="#4aa8ff" stroke-width="1.5" stroke-opacity=".7"/>
+  {%- endfor %}
+  <rect x="290" y="140" width="200" height="54" rx="27" fill="#0b2a78" stroke="#ffc94a" stroke-width="2"/>
+  <text x="390" y="174" text-anchor="middle" fill="#ffd34d" font-family="Kanit,sans-serif" font-size="20">Polygon</text>
+  <line x1="494" y1="167" x2="660" y2="167" stroke="#ffc94a" stroke-width="2" stroke-dasharray="6 5"/>
+  <text x="577" y="158" text-anchor="middle" fill="#ffd34d" font-family="Kanit,sans-serif" font-size="18">?</text>
+  <rect x="664" y="140" width="216" height="54" rx="14" fill="rgba(10,34,98,.45)" stroke="#ffc94a" stroke-width="2" stroke-dasharray="6 5"/>
+  <text x="772" y="162" text-anchor="middle" fill="#fff" font-family="Kanit,sans-serif" font-size="15">ONE Ecosystem (OES)</text>
+  <text x="772" y="182" text-anchor="middle" fill="#ffd34d" font-family="IBM Plex Sans Thai,sans-serif" font-size="11">{{ oes }}</text>
+  {%- for u in uses %}
+  {%- set x = 20 + loop.index0 * 176 %}
+  <line x1="390" y1="196" x2="{{ x + 80 }}" y2="262" stroke="#4aa8ff" stroke-width="1.5" stroke-opacity=".7"/>
+  <rect x="{{ x }}" y="262" width="160" height="48" rx="24" fill="#071d55" stroke="#4aa8ff" stroke-width="1.5"/>
+  <text x="{{ x + 80 }}" y="291" text-anchor="middle" fill="#fff" font-family="IBM Plex Sans Thai,sans-serif" font-size="14">{{ u }}</text>
+  {%- endfor %}
+</svg>

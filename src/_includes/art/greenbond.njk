@@ -1,0 +1,39 @@
+{#- ภาพประกอบหัวข้อ Research 9.3: ชั้นบันทึกสินทรัพย์ (Polygon) แยกจากชั้นชำระเงิน (PONTES – Eurosystem) และเชื่อมต่อกัน -#}
+{%- set th = lang == "th" -%}
+{%- set t = {
+  asset: th and "ชั้นสินทรัพย์ดิจิทัล" or "Digital asset layer",
+  assetCap: th and "ออก บันทึก และโอนพันธบัตรดิจิทัล" or "Issue, record and transfer the digital bond",
+  cash: th and "ชั้นการชำระเงิน" or "Settlement layer",
+  cashCap: th and "ชำระราคาด้วยเงินธนาคารกลาง" or "Cash leg settled in central bank money",
+  issuer: th and "ผู้ออก" or "Issuer",
+  investors: th and "ผู้ลงทุน" or "Investors",
+  link: th and "เชื่อมต่อระหว่างระบบ" or "Interoperability"
+} -%}
+<svg class="art art-wide" viewBox="0 0 900 300" role="img" aria-label="{{ t.asset }}: Polygon — {{ t.assetCap }}; {{ t.cash }}: PONTES – Eurosystem — {{ t.cashCap }}" fill="none">
+  <defs><marker id="gba" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4aa8ff"/></marker>
+  <marker id="gbg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#ffc94a"/></marker></defs>
+  <rect x="10" y="12" width="880" height="112" rx="18" fill="rgba(10,34,98,.45)" stroke="#4aa8ff" stroke-width="1.5"/>
+  <text x="34" y="44" fill="#9cc4ff" font-family="IBM Plex Sans Thai,sans-serif" font-size="13">{{ t.asset }}</text>
+  <text x="34" y="70" fill="#fff" font-family="Kanit,sans-serif" font-size="20">Polygon</text>
+  <text x="34" y="92" fill="#9cc4ff" font-family="IBM Plex Sans Thai,sans-serif" font-size="12">DLT</text>
+  <rect x="200" y="38" width="140" height="60" rx="12" fill="#071d55" stroke="#4aa8ff" stroke-width="2"/>
+  <text x="270" y="64" text-anchor="middle" fill="#fff" font-family="Kanit,sans-serif" font-size="16">CDP</text>
+  <text x="270" y="84" text-anchor="middle" fill="#9cc4ff" font-family="IBM Plex Sans Thai,sans-serif" font-size="12">{{ t.issuer }}</text>
+  <line x1="344" y1="68" x2="406" y2="68" stroke="#4aa8ff" stroke-width="2" marker-end="url(#gba)"/>
+  <rect x="410" y="30" width="230" height="76" rx="14" fill="#0b2a78" stroke="#ffc94a" stroke-width="2"/>
+  <text x="525" y="62" text-anchor="middle" fill="#fff" font-family="Kanit,sans-serif" font-size="16">Digital Green Bond</text>
+  <text x="525" y="86" text-anchor="middle" fill="#ffd34d" font-family="Kanit,sans-serif" font-size="15">€100M · 3.627% · 2029</text>
+  <line x1="644" y1="68" x2="706" y2="68" stroke="#4aa8ff" stroke-width="2" marker-end="url(#gba)"/>
+  <rect x="710" y="38" width="150" height="60" rx="12" fill="#071d55" stroke="#4aa8ff" stroke-width="2"/>
+  <text x="785" y="74" text-anchor="middle" fill="#fff" font-family="IBM Plex Sans Thai,sans-serif" font-size="15">{{ t.investors }}</text>
+  <text x="525" y="148" text-anchor="middle" fill="#9cc4ff" font-family="IBM Plex Sans Thai,sans-serif" font-size="12">{{ t.assetCap }}</text>
+  <line x1="525" y1="158" x2="525" y2="196" stroke="#ffc94a" stroke-width="2" stroke-dasharray="6 5" marker-start="url(#gbg)" marker-end="url(#gbg)"/>
+  <text x="540" y="182" fill="#ffd34d" font-family="IBM Plex Sans Thai,sans-serif" font-size="13">{{ t.link }}</text>
+  <rect x="10" y="200" width="880" height="88" rx="18" fill="rgba(10,34,98,.45)" stroke="#ffc94a" stroke-width="1.5" stroke-opacity=".6"/>
+  <text x="34" y="232" fill="#9cc4ff" font-family="IBM Plex Sans Thai,sans-serif" font-size="13">{{ t.cash }}</text>
+  <text x="34" y="258" fill="#fff" font-family="Kanit,sans-serif" font-size="20">PONTES</text>
+  <text x="34" y="278" fill="#9cc4ff" font-family="IBM Plex Sans Thai,sans-serif" font-size="12">Eurosystem</text>
+  <rect x="410" y="212" width="230" height="64" rx="14" fill="#0b2a78" stroke="#4aa8ff" stroke-width="2"/>
+  <text x="525" y="242" text-anchor="middle" fill="#fff" font-family="Kanit,sans-serif" font-size="16">Central Bank Money</text>
+  <text x="525" y="264" text-anchor="middle" fill="#9cc4ff" font-family="IBM Plex Sans Thai,sans-serif" font-size="12">{{ t.cashCap }}</text>
+</svg>
