@@ -654,3 +654,15 @@ a.model:hover { box-shadow: 0 0 24px rgba(74, 168, 255, .45); }
   .rs-num { width: 48px; height: 48px; font-size: 1.1rem; }
   .motto { letter-spacing: .12em; font-size: .85rem; }
 }
+
+/* ---------- การ์ดเอกสารอ้างอิง (Research 10.3) ---------- */
+.refs { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1rem; margin: 0 0 1rem; }
+.ref { display: flex; flex-direction: column; gap: .6rem; padding: 1.3rem; border: 1px solid rgba(90, 170, 255, .45); border-radius: 18px; background: rgba(10, 34, 98, .5); }
+.ref .ico { stroke: var(--gold-text); }
+.ref h4 { margin: 0; font-family: var(--head); font-size: 1.05rem; font-weight: 500; line-height: 1.4; color: #fff; }
+.ref-meta { margin: 0; display: grid; gap: .25rem; font-size: .88rem; }
+.ref-meta div { display: grid; grid-template-columns: 6.5rem 1fr; gap: .5rem; }
+.ref-meta dt { color: var(--gold); }
+.ref-meta dd { margin: 0; color: var(--muted); }
+.ref p { margin: 0; font-size: .95rem; line-height: 1.6; }
+.ref .src { margin-top: auto; }
