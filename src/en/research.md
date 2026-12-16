@@ -27,6 +27,7 @@ wide: true
 <a href="#s11"><b>11</b>Research Methodology</a>
 <a href="#s12" class="toc-gold"><b>12</b>DSP Pool and DealShaker</a>
 <a href="#s13" class="toc-gold"><b>13</b>Polygon and Digital Finance</a>
+<a href="#s14" class="toc-gold"><b>14</b>sCBDC and OES</a>
 </nav>
 
 <section class="rs" id="s1">
@@ -793,14 +794,41 @@ wide: true
 {{ src("Ethereum EIPs", "https://eips.ethereum.org/") }}
 </ul>
 </div>
+
+<div class="detail detail-alt" id="r13-principles">
+<h3 class="rs-sub">Research Principles</h3>
+<p>Research under this section follows principles of academic neutrality and evidence-based verification. Similar technologies or the presence of projects on the same blockchain must not be treated as proof of institutional cooperation.</p>
+<p>Information from platform developers, data providers, and independent institutions will be classified and cross-checked, particularly in matters involving financial transactions, wallet ownership, and organizational relationships.</p>
+<p class="pull">The research does not assume in advance that OES is or is not connected to global financial institutions. Its purpose is to establish facts through verifiable documentation, technology, and on-chain evidence.</p>
+</div>
+</section>
+
+<section class="rs rs-case" id="s14">
+<header class="rs-head"><span class="rs-num">14</span><div><p class="rs-en">sCBDC &amp; OES · OES AND SYNTHETIC CENTRAL BANK DIGITAL CURRENCY (sCBDC)</p><h2>OES and the Concept of Synthetic Central Bank Digital Currency</h2></div></header>
+<p class="case-flag">{{ icon("question", 22) }}<span>Under investigation — the information in this section has not been independently verified</span></p>
+<p class="rs-tag">Exploring the Potential Relationship Between Synthetic Central Bank Digital Currency and OES</p>
+<p class="lead">Investigating the Potential Relationship Between OES and the Synthetic CBDC Framework</p>
+<div class="figure">{% include "art/scbdc.njk" %}</div>
+<h3 class="rs-sub">Research Overview</h3>
+<p>This study examines the concept of Synthetic Central Bank Digital Currency (sCBDC) and investigates whether OES possesses any characteristics or structural elements that may be consistent with this framework.</p>
+<p>The research considers the development of digital financial systems, the role of private-sector participants, and potential relationships with central bank financial infrastructure.</p>
+<h3 class="rs-sub">Key Areas of Investigation</h3>
+<ol class="questions"><li>The concepts, principles, and models of Synthetic Central Bank Digital Currency.</li><li>The global development of CBDCs and digital financial infrastructure.</li><li>The role of private-sector entities in issuing and managing digital assets.</li><li>The structure, issuer, mechanisms, and utility of the OES digital asset.</li><li>Reserve arrangements, backing assets, and redemption mechanisms.</li><li>Potential connections with central bank reserves and financial infrastructure.</li><li>Legal status, regulatory oversight, and evidence of institutional recognition.</li></ol>
+<h3 class="rs-sub">Research Hypothesis</h3>
+<p class="callout">OES may represent a privately developed digital monetary ecosystem with characteristics potentially consistent with the Synthetic CBDC framework, subject to independent verification.</p>
+<h3 class="rs-sub">Preliminary References</h3>
+<div class="refs">
+<article class="ref">{{ icon("book", 30) }}<h4>1. The Rise of Digital Money (2019)</h4><dl class="ref-meta"><div><dt>Authors</dt><dd>Tobias Adrian and Tommaso Mancini-Griffoli</dd></div></dl><p>An International Monetary Fund (IMF) publication introducing the Synthetic CBDC concept and exploring the potential relationship between private-sector digital money providers and central bank reserves.</p><ul class="src">{{ src("Source", "https://www.imf.org/en/Publications/fintech-notes/Issues/2019/07/12/The-Rise-of-Digital-Money-47097") }}</ul></article>
+<article class="ref">{{ icon("doc", 30) }}<h4>2. A Survey of Research on Retail Central Bank Digital Currency (2020)</h4><dl class="ref-meta"><div><dt>Authors</dt><dd>John Kiff et al.</dd></div></dl><p>An IMF research paper reviewing CBDC concepts and models, including an explanation of Synthetic CBDC and the distinction between private-sector liabilities and central bank liabilities.</p><ul class="src">{{ src("Source", "https://www.imf.org/en/Publications/WP/Issues/2020/06/26/A-Survey-of-Research-on-Retail-Central-Bank-Digital-Currency-49517") }}</ul></article>
+</div>
 </section>
 
 <section class="closing">
 {% include "art/orbits.njk" %}
 <div class="closing-inner">
-<p class="story-num">13 · RESEARCH PRINCIPLES</p>
-<p>Research under this section follows principles of academic neutrality and evidence-based verification. Similar technologies or the presence of projects on the same blockchain must not be treated as proof of institutional cooperation.</p>
-<p>Information from platform developers, data providers, and independent institutions will be classified and cross-checked, particularly in matters involving financial transactions, wallet ownership, and organizational relationships.</p>
-<p class="closing-final">The research does not assume in advance that OES is or is not connected to global financial institutions. Its purpose is to establish facts through verifiable documentation, technology, and on-chain evidence.</p>
+<p class="story-num">14 · RESEARCH PRINCIPLE</p>
+<p>This study does not assume or predetermine the status of OES. All findings and conclusions will be based on verifiable evidence, including official publications, technical records, financial structures, legal documentation, and institutional confirmation.</p>
+<p>We begin with a hypothesis, not a predetermined conclusion. Evidence will determine the outcome.</p>
+<p class="closing-final">We are prepared to accept the findings, whatever the outcome may be.</p>
 </div>
 </section>
